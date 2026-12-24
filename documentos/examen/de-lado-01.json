@@ -1,0 +1,47 @@
+{
+  "idioma" : "es",
+  "efecto" : "de lado",
+  "trampa" : "",
+  "datos" : {
+    "tipo" : "factura",
+    "proveedor" : {
+      "nombre" : "Muebles Tres Robles, S.A. de C.V.",
+      "idFiscal" : "MTR120912XX1"
+    },
+    "receptor" : {
+      "nombre" : "Repostería Luna de Azúcar",
+      "idFiscal" : "RLA190315XX2"
+    },
+    "folio" : "MT-4410",
+    "uuid" : null,
+    "fecha" : "2026-10-14",
+    "fechaImpresa" : "14 oct 2026",
+    "moneda" : "MXN",
+    "tipoCambio" : null,
+    "subtotal" : "6350",
+    "descuento" : "350",
+    "otrosCargos" : null,
+    "total" : "6960",
+    "conceptos" : [ {
+      "descripcion" : "Mesa de trabajo acero 1.20 m",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : "3890",
+      "importe" : "3890",
+      "descuento" : null
+    }, {
+      "descripcion" : "Banco alto",
+      "cantidad" : "4",
+      "unidad" : null,
+      "precio" : "615",
+      "importe" : "2460",
+      "descuento" : null
+    } ],
+    "impuestos" : [ {
+      "nombre" : "IVA",
+      "tasa" : "16",
+      "importe" : "960",
+      "retenido" : false
+    } ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "idioma" : "es",
+  "efecto" : "foto",
+  "trampa" : "",
+  "datos" : {
+    "tipo" : "ticket",
+    "proveedor" : {
+      "nombre" : "Súper La Palma",
+      "idFiscal" : "SPA120530XX9"
+    },
+    "receptor" : {
+      "nombre" : null,
+      "idFiscal" : null
+    },
+    "folio" : "004417",
+    "uuid" : null,
+    "fecha" : "2026-11-22",
+    "fechaImpresa" : "22/11/2026",
+    "moneda" : "MXN",
+    "tipoCambio" : null,
+    "subtotal" : "579.66",
+    "descuento" : null,
+    "otrosCargos" : null,
+    "total" : "672.40",
+    "conceptos" : [ {
+      "descripcion" : "Mantequilla 500 g",
+      "cantidad" : "3",
+      "unidad" : null,
+      "precio" : "118.50",
+      "importe" : "355.50",
+      "descuento" : null
+    }, {
+      "descripcion" : "Crema para batir 1 L",
+      "cantidad" : "2",
+      "unidad" : null,
+      "precio" : "92",
+      "importe" : "184",
+      "descuento" : null
+    }, {
+      "descripcion" : "Papel encerado",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : "46.90",
+      "importe" : "46.90",
+      "descuento" : null
+    }, {
+      "descripcion" : "Leche evaporada",
+      "cantidad" : "4",
+      "unidad" : null,
+      "precio" : "21.50",
+      "importe" : "86",
+      "descuento" : null
+    } ],
+    "impuestos" : [ {
+      "nombre" : "IVA",
+      "tasa" : "16",
+      "importe" : "92.74",
+      "retenido" : false
+    } ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "huella" : "ff4d7c9c89b285a2e38935fd60a713f837b0bf298891b972eb060b63315718b2",
+  "modelo" : "gemini-3.5-flash-lite",
+  "instrucciones" : "v1",
+  "respuesta" : "{\n  \"type\": \"ticket\",\n  \"supplier\": \"Morning Lark Coffee\",\n  \"supplier_tax_id\": null,\n  \"customer\": null,\n  \"customer_tax_id\": null,\n  \"number\": \"0815\",\n  \"uuid\": null,\n  \"date_printed\": \"11/14/2026\",\n  \"date\": \"2026-11-14\",\n  \"currency\": \"USD\",\n  \"lines\": [\n    {\n      \"description\": \"Cappuccino\",\n      \"quantity\": 2,\n      \"unit_price\": null,\n      \"amount\": 9.50\n    },\n    {\n      \"description\": \"Blueberry scone\",\n      \"quantity\": 1,\n      \"unit_price\": null,\n      \"amount\": 3.95\n    }\n  ],\n  \"subtotal\": 13.45,\n  \"discount\": null,\n  \"other_charges\": 2.50,\n  \"taxes\": [\n    {\n      \"name\": \"Sales tax\",\n      \"rate\": 8.875,\n      \"amount\": 1.19,\n      \"withheld\": false\n    }\n  ],\n  \"total\": 17.14\n}",
+  "error" : null,
+  "tokensEntrada" : 1058,
+  "tokensSalida" : 305,
+  "milisegundos" : 1616
+}

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Ejemplo sin validez fiscal: empresas, RFC y sellos inventados -->
+<cfdi:Comprobante xmlns:cfdi="http://www.sat.gob.mx/cfd/4" xmlns:tfd="http://www.sat.gob.mx/TimbreFiscalDigital" Version="4.0" Serie="SC" Folio="812" Fecha="2026-12-01T11:24:05" Sello="EJEMPLO" NoCertificado="00000000000000000000" Certificado="EJEMPLO" SubTotal="27.50" Moneda="USD" TipoCambio="18.2350" Total="31.90" TipoDeComprobante="I" Exportacion="01" FormaPago="03" MetodoPago="PUE" LugarExpedicion="40900">
+  <cfdi:Emisor Rfc="SCO210308XX8" Nombre="Software Colibrí, S.A.P.I. de C.V." RegimenFiscal="601"/>
+  <cfdi:Receptor Rfc="RLA190315XX2" Nombre="Repostería Luna de Azúcar" DomicilioFiscalReceptor="40900" RegimenFiscalReceptor="626" UsoCFDI="G03"/>
+  <cfdi:Conceptos>
+    <cfdi:Concepto ClaveProdServ="01010101" Cantidad="1" ClaveUnidad="H87" Descripcion="Módulo de inventario, mensual" ValorUnitario="18.50" Importe="18.50" ObjetoImp="02"/>
+    <cfdi:Concepto ClaveProdServ="01010101" Cantidad="3" ClaveUnidad="H87" Descripcion="Usuario adicional" ValorUnitario="3.00" Importe="9.00" ObjetoImp="02"/>
+  </cfdi:Conceptos>
+  <cfdi:Impuestos TotalImpuestosTrasladados="4.40">
+    <cfdi:Traslados>
+      <cfdi:Traslado Base="27.50" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="4.40"/>
+    </cfdi:Traslados>
+  </cfdi:Impuestos>
+  <cfdi:Complemento>
+    <tfd:TimbreFiscalDigital Version="1.1" UUID="2D7E90B4-C513-4F6A-8E29-B1706DA3C58F" FechaTimbrado="2026-12-01T11:24:39" RfcProvCertif="EJE010101XX0" SelloCFD="EJEMPLO" NoCertificadoSAT="00000000000000000000" SelloSAT="EJEMPLO"/>
+  </cfdi:Complemento>
+</cfdi:Comprobante>

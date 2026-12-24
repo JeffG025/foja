@@ -1,0 +1,47 @@
+{
+  "idioma" : "es",
+  "efecto" : "foto",
+  "trampa" : "total mal",
+  "datos" : {
+    "tipo" : "ticket",
+    "proveedor" : {
+      "nombre" : "Dulcería La Piñata",
+      "idFiscal" : "DLP090430XX4"
+    },
+    "receptor" : {
+      "nombre" : null,
+      "idFiscal" : null
+    },
+    "folio" : "4471",
+    "uuid" : null,
+    "fecha" : "2026-12-06",
+    "fechaImpresa" : "06/12/2026",
+    "moneda" : "MXN",
+    "tipoCambio" : null,
+    "subtotal" : "245.69",
+    "descuento" : null,
+    "otrosCargos" : null,
+    "total" : "258",
+    "conceptos" : [ {
+      "descripcion" : "Chispas de colores 1 kg",
+      "cantidad" : "2",
+      "unidad" : null,
+      "precio" : "87",
+      "importe" : "174",
+      "descuento" : null
+    }, {
+      "descripcion" : "Paleta decorada",
+      "cantidad" : "6",
+      "unidad" : null,
+      "precio" : "18.50",
+      "importe" : "111",
+      "descuento" : null
+    } ],
+    "impuestos" : [ {
+      "nombre" : "IVA",
+      "tasa" : "16",
+      "importe" : "39.31",
+      "retenido" : false
+    } ]
+  }
+}

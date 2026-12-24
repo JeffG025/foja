@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Ejemplo sin validez fiscal: empresas, RFC y sellos inventados -->
+<cfdi:Comprobante xmlns:cfdi="http://www.sat.gob.mx/cfd/4" xmlns:tfd="http://www.sat.gob.mx/TimbreFiscalDigital" Version="4.0" Serie="NC" Folio="188" Fecha="2026-11-04T11:24:05" Sello="EJEMPLO" NoCertificado="00000000000000000000" Certificado="EJEMPLO" SubTotal="236.00" Moneda="MXN" Total="273.76" TipoDeComprobante="E" Exportacion="01" FormaPago="03" MetodoPago="PUE" LugarExpedicion="40900">
+  <cfdi:Emisor Rfc="EPA180611XX4" Nombre="Empaques del Pacífico, S. de R.L." RegimenFiscal="601"/>
+  <cfdi:Receptor Rfc="RLA190315XX2" Nombre="Repostería Luna de Azúcar" DomicilioFiscalReceptor="40900" RegimenFiscalReceptor="626" UsoCFDI="G03"/>
+  <cfdi:Conceptos>
+    <cfdi:Concepto ClaveProdServ="01010101" Cantidad="20" ClaveUnidad="H87" Descripcion="Caja para pastel 26 cm, devolución" ValorUnitario="11.80" Importe="236.00" ObjetoImp="02"/>
+  </cfdi:Conceptos>
+  <cfdi:Impuestos TotalImpuestosTrasladados="37.76">
+    <cfdi:Traslados>
+      <cfdi:Traslado Base="236.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="37.76"/>
+    </cfdi:Traslados>
+  </cfdi:Impuestos>
+  <cfdi:Complemento>
+    <tfd:TimbreFiscalDigital Version="1.1" UUID="B83C5F27-1E60-49DA-97C2-6A0D4E9F15B8" FechaTimbrado="2026-11-04T11:24:39" RfcProvCertif="EJE010101XX0" SelloCFD="EJEMPLO" NoCertificadoSAT="00000000000000000000" SelloSAT="EJEMPLO"/>
+  </cfdi:Complemento>
+</cfdi:Comprobante>

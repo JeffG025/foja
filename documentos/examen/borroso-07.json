@@ -1,0 +1,47 @@
+{
+  "idioma" : "en",
+  "efecto" : "borroso",
+  "trampa" : "",
+  "datos" : {
+    "tipo" : "factura",
+    "proveedor" : {
+      "nombre" : "Copper Kettle Repair",
+      "idFiscal" : "00-2286709"
+    },
+    "receptor" : {
+      "nombre" : "Repostería Luna de Azúcar",
+      "idFiscal" : null
+    },
+    "folio" : "0419",
+    "uuid" : null,
+    "fecha" : "2026-11-30",
+    "fechaImpresa" : "November 30, 2026",
+    "moneda" : "USD",
+    "tipoCambio" : null,
+    "subtotal" : "220.30",
+    "descuento" : null,
+    "otrosCargos" : null,
+    "total" : "231.98",
+    "conceptos" : [ {
+      "descripcion" : "Labor, hours",
+      "cantidad" : "2.25",
+      "unidad" : null,
+      "precio" : "72",
+      "importe" : "162",
+      "descuento" : null
+    }, {
+      "descripcion" : "Heating element",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : "58.30",
+      "importe" : "58.30",
+      "descuento" : null
+    } ],
+    "impuestos" : [ {
+      "nombre" : "Sales tax",
+      "tasa" : "5.30",
+      "importe" : "11.68",
+      "retenido" : false
+    } ]
+  }
+}

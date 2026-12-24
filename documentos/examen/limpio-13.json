@@ -1,0 +1,49 @@
+{
+  "idioma" : "en",
+  "efecto" : "",
+  "trampa" : "",
+  "datos" : {
+    "tipo" : "factura",
+    "proveedor" : {
+      "nombre" : "Tallgrass Cloud Services Inc.",
+      "idFiscal" : "00-6402917"
+    },
+    "receptor" : {
+      "nombre" : "Repostería Luna de Azúcar",
+      "idFiscal" : null
+    },
+    "folio" : "TCS-0091827",
+    "uuid" : null,
+    "fecha" : "2026-12-01",
+    "fechaImpresa" : "Dec 1, 2026",
+    "moneda" : "USD",
+    "tipoCambio" : null,
+    "subtotal" : "45.17",
+    "descuento" : null,
+    "otrosCargos" : null,
+    "total" : "45.17",
+    "conceptos" : [ {
+      "descripcion" : "Compute hours, small instance",
+      "cantidad" : "730",
+      "unidad" : null,
+      "precio" : "0.0416",
+      "importe" : "30.37",
+      "descuento" : null
+    }, {
+      "descripcion" : "Storage, GB-month",
+      "cantidad" : "50",
+      "unidad" : null,
+      "precio" : "0.08",
+      "importe" : "4",
+      "descuento" : null
+    }, {
+      "descripcion" : "Outbound traffic, GB",
+      "cantidad" : "120",
+      "unidad" : null,
+      "precio" : "0.09",
+      "importe" : "10.80",
+      "descuento" : null
+    } ],
+    "impuestos" : [ ]
+  }
+}

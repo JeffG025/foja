@@ -1,0 +1,52 @@
+{
+  "idioma" : "es",
+  "efecto" : "",
+  "trampa" : "",
+  "datos" : {
+    "tipo" : "factura",
+    "proveedor" : {
+      "nombre" : "Transportes Bahía Azul",
+      "idFiscal" : "TBA160917XX2"
+    },
+    "receptor" : {
+      "nombre" : "Repostería Luna de Azúcar",
+      "idFiscal" : "RLA190315XX2"
+    },
+    "folio" : "TR-0087",
+    "uuid" : null,
+    "fecha" : "2026-09-08",
+    "fechaImpresa" : "08/09/2026",
+    "moneda" : "MXN",
+    "tipoCambio" : null,
+    "subtotal" : "1600",
+    "descuento" : null,
+    "otrosCargos" : null,
+    "total" : "1792",
+    "conceptos" : [ {
+      "descripcion" : "Entrega local",
+      "cantidad" : "3",
+      "unidad" : null,
+      "precio" : "220",
+      "importe" : "660",
+      "descuento" : null
+    }, {
+      "descripcion" : "Entrega foránea Acapulco",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : "940",
+      "importe" : "940",
+      "descuento" : null
+    } ],
+    "impuestos" : [ {
+      "nombre" : "IVA",
+      "tasa" : "16",
+      "importe" : "256",
+      "retenido" : false
+    }, {
+      "nombre" : "IVA",
+      "tasa" : "4",
+      "importe" : "64",
+      "retenido" : true
+    } ]
+  }
+}

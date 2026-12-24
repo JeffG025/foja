@@ -1,0 +1,57 @@
+{
+  "idioma" : "es",
+  "efecto" : "",
+  "trampa" : "",
+  "datos" : {
+    "tipo" : "factura",
+    "proveedor" : {
+      "nombre" : "Marina Olvera Tapia",
+      "idFiscal" : "OETM880904XX7"
+    },
+    "receptor" : {
+      "nombre" : "Repostería Luna de Azúcar",
+      "idFiscal" : "RLA190315XX2"
+    },
+    "folio" : "318",
+    "uuid" : "5C80F3E2-9B6A-47D1-B0C4-E83A1F25D976",
+    "fecha" : "2026-09-30",
+    "fechaImpresa" : "30 de septiembre de 2026",
+    "moneda" : "MXN",
+    "tipoCambio" : null,
+    "subtotal" : "4350",
+    "descuento" : null,
+    "otrosCargos" : null,
+    "total" : "4527.62",
+    "conceptos" : [ {
+      "descripcion" : "Asesoría contable, septiembre",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : "3500",
+      "importe" : "3500",
+      "descuento" : null
+    }, {
+      "descripcion" : "Declaración bimestral",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : "850",
+      "importe" : "850",
+      "descuento" : null
+    } ],
+    "impuestos" : [ {
+      "nombre" : "IVA",
+      "tasa" : "16",
+      "importe" : "696",
+      "retenido" : false
+    }, {
+      "nombre" : "ISR",
+      "tasa" : "1.25",
+      "importe" : "54.38",
+      "retenido" : true
+    }, {
+      "nombre" : "IVA",
+      "tasa" : "10.6667",
+      "importe" : "464",
+      "retenido" : true
+    } ]
+  }
+}

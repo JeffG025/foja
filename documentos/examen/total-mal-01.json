@@ -1,0 +1,47 @@
+{
+  "idioma" : "es",
+  "efecto" : "",
+  "trampa" : "total mal",
+  "datos" : {
+    "tipo" : "factura",
+    "proveedor" : {
+      "nombre" : "Aceites Valle Hondo, S.A. de C.V.",
+      "idFiscal" : "AVH150618XX3"
+    },
+    "receptor" : {
+      "nombre" : "Repostería Luna de Azúcar",
+      "idFiscal" : "RLA190315XX2"
+    },
+    "folio" : "AV-6720",
+    "uuid" : null,
+    "fecha" : "2026-11-04",
+    "fechaImpresa" : "04/11/2026",
+    "moneda" : "MXN",
+    "tipoCambio" : null,
+    "subtotal" : "1802",
+    "descuento" : null,
+    "otrosCargos" : null,
+    "total" : "1892",
+    "conceptos" : [ {
+      "descripcion" : "Aceite de canola 5 L",
+      "cantidad" : "5",
+      "unidad" : null,
+      "precio" : "268",
+      "importe" : "1340",
+      "descuento" : null
+    }, {
+      "descripcion" : "Manteca vegetal 3 kg",
+      "cantidad" : "3",
+      "unidad" : null,
+      "precio" : "154",
+      "importe" : "462",
+      "descuento" : null
+    } ],
+    "impuestos" : [ {
+      "nombre" : "IVA",
+      "tasa" : "0",
+      "importe" : "0",
+      "retenido" : false
+    } ]
+  }
+}

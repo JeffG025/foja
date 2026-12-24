@@ -1,0 +1,54 @@
+{
+  "idioma" : "es",
+  "efecto" : "en ángulo",
+  "trampa" : "",
+  "datos" : {
+    "tipo" : "ticket",
+    "proveedor" : {
+      "nombre" : "Plásticos y Desechables Omega",
+      "idFiscal" : "PDO140321XX2"
+    },
+    "receptor" : {
+      "nombre" : null,
+      "idFiscal" : null
+    },
+    "folio" : "60277",
+    "uuid" : null,
+    "fecha" : "2026-12-07",
+    "fechaImpresa" : "07/12/2026",
+    "moneda" : "MXN",
+    "tipoCambio" : null,
+    "subtotal" : "248.97",
+    "descuento" : null,
+    "otrosCargos" : null,
+    "total" : "288.80",
+    "conceptos" : [ {
+      "descripcion" : "Vaso 8 oz, 50 pz",
+      "cantidad" : "3",
+      "unidad" : null,
+      "precio" : "47",
+      "importe" : "141",
+      "descuento" : null
+    }, {
+      "descripcion" : "Cuchara, 100 pz",
+      "cantidad" : "2",
+      "unidad" : null,
+      "precio" : "39.90",
+      "importe" : "79.80",
+      "descuento" : null
+    }, {
+      "descripcion" : "Servilleta, 500 pz",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : "68",
+      "importe" : "68",
+      "descuento" : null
+    } ],
+    "impuestos" : [ {
+      "nombre" : "IVA",
+      "tasa" : "16",
+      "importe" : "39.83",
+      "retenido" : false
+    } ]
+  }
+}

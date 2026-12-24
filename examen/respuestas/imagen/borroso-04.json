@@ -1,0 +1,10 @@
+{
+  "huella" : "3c75607cf18beaa7a120f0015b6213a550701d4566c852eca153ad343d46c755",
+  "modelo" : "gemini-3.5-flash-lite",
+  "instrucciones" : "v1",
+  "respuesta" : "{\n  \"type\": \"ticket\",\n  \"supplier\": \"Farmacia Santa Rosa\",\n  \"supplier_tax_id\": \"FSR030930XX5\",\n  \"customer\": null,\n  \"customer_tax_id\": null,\n  \"number\": \"883011\",\n  \"uuid\": null,\n  \"date_printed\": \"08/12/2026\",\n  \"date\": \"2026-12-08\",\n  \"currency\": \"MXN\",\n  \"lines\": [\n    {\n      \"description\": \"BOTIQUIN BASICO\",\n      \"quantity\": 1.0,\n      \"unit_price\": 349.0,\n      \"amount\": 349.0\n    },\n    {\n      \"description\": \"GUANTES DE NITRILO, 100 PZ\",\n      \"quantity\": 2.0,\n      \"unit_price\": 185.0,\n      \"amount\": 370.0\n    }\n  ],\n  \"subtotal\": 619.83,\n  \"discount\": null,\n  \"other_charges\": null,\n  \"taxes\": [\n    {\n      \"name\": \"IVA\",\n      \"rate\": 16.0,\n      \"amount\": 99.17,\n      \"withheld\": false\n    }\n  ],\n  \"total\": 719.0\n}",
+  "error" : null,
+  "tokensEntrada" : 1625,
+  "tokensSalida" : 342,
+  "milisegundos" : 2885
+}

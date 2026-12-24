@@ -1,0 +1,54 @@
+{
+  "idioma" : "es",
+  "efecto" : "borroso",
+  "trampa" : "",
+  "datos" : {
+    "tipo" : "factura",
+    "proveedor" : {
+      "nombre" : "Frutas y Verduras San Isidro",
+      "idFiscal" : "FVI110515XX4"
+    },
+    "receptor" : {
+      "nombre" : "Repostería Luna de Azúcar",
+      "idFiscal" : "RLA190315XX2"
+    },
+    "folio" : "SI-908",
+    "uuid" : null,
+    "fecha" : "2026-11-11",
+    "fechaImpresa" : "11/11/2026",
+    "moneda" : "MXN",
+    "tipoCambio" : null,
+    "subtotal" : "3179",
+    "descuento" : null,
+    "otrosCargos" : null,
+    "total" : "3179",
+    "conceptos" : [ {
+      "descripcion" : "Fresa, caja 5 kg",
+      "cantidad" : "8",
+      "unidad" : null,
+      "precio" : "245",
+      "importe" : "1960",
+      "descuento" : null
+    }, {
+      "descripcion" : "Zarzamora, caja 2 kg",
+      "cantidad" : "3",
+      "unidad" : null,
+      "precio" : "310",
+      "importe" : "930",
+      "descuento" : null
+    }, {
+      "descripcion" : "Limón persa kg",
+      "cantidad" : "10",
+      "unidad" : null,
+      "precio" : "28.90",
+      "importe" : "289",
+      "descuento" : null
+    } ],
+    "impuestos" : [ {
+      "nombre" : "IVA",
+      "tasa" : "0",
+      "importe" : "0",
+      "retenido" : false
+    } ]
+  }
+}

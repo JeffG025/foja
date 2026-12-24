@@ -1,0 +1,3 @@
+#!/bin/sh
+# Uso: ./examen leer [imagen|enderezada|pdf]   o   ./examen repetir [variante]
+cd "$(dirname "$0")" && ./mvnw -B -q compile exec:java -Dexec.mainClass=com.foja.examen.Examen "-Dexec.args=$*"

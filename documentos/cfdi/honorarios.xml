@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Ejemplo sin validez fiscal: empresas, RFC y sellos inventados -->
+<cfdi:Comprobante xmlns:cfdi="http://www.sat.gob.mx/cfd/4" xmlns:tfd="http://www.sat.gob.mx/TimbreFiscalDigital" Version="4.0" Folio="331" Fecha="2026-11-30T11:24:05" Sello="EJEMPLO" NoCertificado="00000000000000000000" Certificado="EJEMPLO" SubTotal="3500.00" Moneda="MXN" Total="3642.92" TipoDeComprobante="I" Exportacion="01" FormaPago="03" MetodoPago="PUE" LugarExpedicion="40900">
+  <cfdi:Emisor Rfc="OETM880904XX7" Nombre="Marina Olvera Tapia" RegimenFiscal="601"/>
+  <cfdi:Receptor Rfc="RLA190315XX2" Nombre="Repostería Luna de Azúcar" DomicilioFiscalReceptor="40900" RegimenFiscalReceptor="626" UsoCFDI="G03"/>
+  <cfdi:Conceptos>
+    <cfdi:Concepto ClaveProdServ="01010101" Cantidad="1" ClaveUnidad="H87" Descripcion="Asesoría contable, noviembre" ValorUnitario="3500.00" Importe="3500.00" ObjetoImp="02"/>
+  </cfdi:Conceptos>
+  <cfdi:Impuestos TotalImpuestosRetenidos="417.08" TotalImpuestosTrasladados="560.00">
+    <cfdi:Retenciones>
+      <cfdi:Retencion Impuesto="001" Importe="43.75"/>
+      <cfdi:Retencion Impuesto="002" Importe="373.33"/>
+    </cfdi:Retenciones>
+    <cfdi:Traslados>
+      <cfdi:Traslado Base="3500.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="560.00"/>
+    </cfdi:Traslados>
+  </cfdi:Impuestos>
+  <cfdi:Complemento>
+    <tfd:TimbreFiscalDigital Version="1.1" UUID="94A6E1C3-70FD-4B28-A5B9-D82F3E617C04" FechaTimbrado="2026-11-30T11:24:39" RfcProvCertif="EJE010101XX0" SelloCFD="EJEMPLO" NoCertificadoSAT="00000000000000000000" SelloSAT="EJEMPLO"/>
+  </cfdi:Complemento>
+</cfdi:Comprobante>

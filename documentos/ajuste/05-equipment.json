@@ -1,0 +1,54 @@
+{
+  "idioma" : "en",
+  "efecto" : "",
+  "trampa" : "",
+  "datos" : {
+    "tipo" : "factura",
+    "proveedor" : {
+      "nombre" : "Northwind Kitchen Supply",
+      "idFiscal" : "00-7731940"
+    },
+    "receptor" : {
+      "nombre" : "Repostería Luna de Azúcar",
+      "idFiscal" : null
+    },
+    "folio" : "NK-5507",
+    "uuid" : null,
+    "fecha" : "2026-10-07",
+    "fechaImpresa" : "10/07/2026",
+    "moneda" : "USD",
+    "tipoCambio" : null,
+    "subtotal" : "510.05",
+    "descuento" : null,
+    "otrosCargos" : "36.50",
+    "total" : "588.63",
+    "conceptos" : [ {
+      "descripcion" : "Stand mixer 7 qt, red",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : "429",
+      "importe" : "429",
+      "descuento" : null
+    }, {
+      "descripcion" : "Half sheet pan, aluminum",
+      "cantidad" : "3",
+      "unidad" : null,
+      "precio" : "18.75",
+      "importe" : "56.25",
+      "descuento" : null
+    }, {
+      "descripcion" : "Silicone baking mat",
+      "cantidad" : "2",
+      "unidad" : null,
+      "precio" : "12.40",
+      "importe" : "24.80",
+      "descuento" : null
+    } ],
+    "impuestos" : [ {
+      "nombre" : "Sales tax",
+      "tasa" : "8.25",
+      "importe" : "42.08",
+      "retenido" : false
+    } ]
+  }
+}

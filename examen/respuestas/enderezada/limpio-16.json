@@ -1,0 +1,10 @@
+{
+  "huella" : "ffb6b0a60a599ab4c68e9c8590f7b6e88fa010930e07099c31bebf3ec156be1a",
+  "modelo" : "gemini-3.5-flash-lite",
+  "instrucciones" : "v1",
+  "respuesta" : "{\n  \"type\": \"factura\",\n  \"supplier\": \"Seguros Cumbre Alta, S.A.\",\n  \"supplier_tax_id\": \"SCA990610XX2\",\n  \"customer\": \"Repostería Luna de Azúcar\",\n  \"customer_tax_id\": \"RLA190315XX2\",\n  \"number\": \"P-7719004\",\n  \"uuid\": \"F8D16C02-AB93-45E7-8D70-24B9E3F5A61C\",\n  \"date_printed\": \"01-09-2026\",\n  \"date\": \"2026-09-01\",\n  \"currency\": \"MXN\",\n  \"lines\": [\n    {\n      \"description\": \"Prima anual, local comercial\",\n      \"quantity\": 1,\n      \"unit_price\": 8420.36,\n      \"amount\": 8420.36\n    },\n    {\n      \"description\": \"Derecho de póliza\",\n      \"quantity\": 1,\n      \"unit_price\": 550.0,\n      \"amount\": 550.0\n    }\n  ],\n  \"subtotal\": 8970.36,\n  \"discount\": null,\n  \"other_charges\": null,\n  \"taxes\": [\n    {\n      \"name\": \"IVA\",\n      \"rate\": 16.0,\n      \"amount\": 1435.26,\n      \"withheld\": false\n    }\n  ],\n  \"total\": 10405.62\n}",
+  "error" : null,
+  "tokensEntrada" : 1620,
+  "tokensSalida" : 402,
+  "milisegundos" : 2487
+}

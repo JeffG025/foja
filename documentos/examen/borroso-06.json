@@ -1,0 +1,54 @@
+{
+  "idioma" : "en",
+  "efecto" : "borroso",
+  "trampa" : "",
+  "datos" : {
+    "tipo" : "factura",
+    "proveedor" : {
+      "nombre" : "Lakeside Uniforms",
+      "idFiscal" : "00-9073341"
+    },
+    "receptor" : {
+      "nombre" : "Repostería Luna de Azúcar",
+      "idFiscal" : null
+    },
+    "folio" : "LU-3365",
+    "uuid" : null,
+    "fecha" : "2026-10-26",
+    "fechaImpresa" : "Oct 26, 2026",
+    "moneda" : "USD",
+    "tipoCambio" : null,
+    "subtotal" : "132.80",
+    "descuento" : null,
+    "otrosCargos" : null,
+    "total" : "142.10",
+    "conceptos" : [ {
+      "descripcion" : "Apron, cotton",
+      "cantidad" : "4",
+      "unidad" : null,
+      "precio" : "21.50",
+      "importe" : "86",
+      "descuento" : null
+    }, {
+      "descripcion" : "Embroidery, one color",
+      "cantidad" : "4",
+      "unidad" : null,
+      "precio" : "6.75",
+      "importe" : "27",
+      "descuento" : null
+    }, {
+      "descripcion" : "Chef cap",
+      "cantidad" : "2",
+      "unidad" : null,
+      "precio" : "9.90",
+      "importe" : "19.80",
+      "descuento" : null
+    } ],
+    "impuestos" : [ {
+      "nombre" : "Sales tax",
+      "tasa" : "7",
+      "importe" : "9.30",
+      "retenido" : false
+    } ]
+  }
+}

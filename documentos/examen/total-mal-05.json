@@ -1,0 +1,47 @@
+{
+  "idioma" : "en",
+  "efecto" : "foto",
+  "trampa" : "total mal",
+  "datos" : {
+    "tipo" : "factura",
+    "proveedor" : {
+      "nombre" : "Willow Lane Florist",
+      "idFiscal" : "00-5836190"
+    },
+    "receptor" : {
+      "nombre" : "Repostería Luna de Azúcar",
+      "idFiscal" : null
+    },
+    "folio" : "WL-0672",
+    "uuid" : null,
+    "fecha" : "2026-08-13",
+    "fechaImpresa" : "Aug 13, 2026",
+    "moneda" : "USD",
+    "tipoCambio" : null,
+    "subtotal" : "67",
+    "descuento" : null,
+    "otrosCargos" : null,
+    "total" : "77.70",
+    "conceptos" : [ {
+      "descripcion" : "Edible flowers, tray",
+      "cantidad" : "2",
+      "unidad" : null,
+      "precio" : "26",
+      "importe" : "52",
+      "descuento" : null
+    }, {
+      "descripcion" : "Delivery",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : "15",
+      "importe" : "15",
+      "descuento" : null
+    } ],
+    "impuestos" : [ {
+      "nombre" : "Sales tax",
+      "tasa" : "8.50",
+      "importe" : "5.70",
+      "retenido" : false
+    } ]
+  }
+}

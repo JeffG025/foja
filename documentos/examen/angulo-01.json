@@ -1,0 +1,47 @@
+{
+  "idioma" : "es",
+  "efecto" : "en ángulo",
+  "trampa" : "",
+  "datos" : {
+    "tipo" : "factura",
+    "proveedor" : {
+      "nombre" : "Panificadora Los Arcos",
+      "idFiscal" : "PLA040707XX9"
+    },
+    "receptor" : {
+      "nombre" : "Repostería Luna de Azúcar",
+      "idFiscal" : "RLA190315XX2"
+    },
+    "folio" : "11582",
+    "uuid" : null,
+    "fecha" : "2026-11-09",
+    "fechaImpresa" : "09/11/2026",
+    "moneda" : "MXN",
+    "tipoCambio" : null,
+    "subtotal" : "920",
+    "descuento" : null,
+    "otrosCargos" : null,
+    "total" : "920",
+    "conceptos" : [ {
+      "descripcion" : "Pan brioche",
+      "cantidad" : "20",
+      "unidad" : null,
+      "precio" : "14.50",
+      "importe" : "290",
+      "descuento" : null
+    }, {
+      "descripcion" : "Base de bizcocho",
+      "cantidad" : "15",
+      "unidad" : null,
+      "precio" : "42",
+      "importe" : "630",
+      "descuento" : null
+    } ],
+    "impuestos" : [ {
+      "nombre" : "IVA",
+      "tasa" : "0",
+      "importe" : "0",
+      "retenido" : false
+    } ]
+  }
+}

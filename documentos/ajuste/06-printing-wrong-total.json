@@ -1,0 +1,54 @@
+{
+  "idioma" : "en",
+  "efecto" : "",
+  "trampa" : "total mal",
+  "datos" : {
+    "tipo" : "factura",
+    "proveedor" : {
+      "nombre" : "Paper Lantern Print Co.",
+      "idFiscal" : "00-2098813"
+    },
+    "receptor" : {
+      "nombre" : "Repostería Luna de Azúcar",
+      "idFiscal" : null
+    },
+    "folio" : "1174",
+    "uuid" : null,
+    "fecha" : "2026-11-19",
+    "fechaImpresa" : "Nov 19, 2026",
+    "moneda" : "USD",
+    "tipoCambio" : null,
+    "subtotal" : "137",
+    "descuento" : null,
+    "otrosCargos" : null,
+    "total" : "154.22",
+    "conceptos" : [ {
+      "descripcion" : "Business cards, matte",
+      "cantidad" : "500",
+      "unidad" : null,
+      "precio" : "0.12",
+      "importe" : "60",
+      "descuento" : null
+    }, {
+      "descripcion" : "Thank-you stickers, 2 in",
+      "cantidad" : "200",
+      "unidad" : null,
+      "precio" : "0.21",
+      "importe" : "42",
+      "descuento" : null
+    }, {
+      "descripcion" : "Layout setup",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : "35",
+      "importe" : "35",
+      "descuento" : null
+    } ],
+    "impuestos" : [ {
+      "nombre" : "Sales tax",
+      "tasa" : "6",
+      "importe" : "8.22",
+      "retenido" : false
+    } ]
+  }
+}

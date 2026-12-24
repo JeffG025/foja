@@ -1,0 +1,47 @@
+{
+  "idioma" : "es",
+  "efecto" : "",
+  "trampa" : "",
+  "datos" : {
+    "tipo" : "factura",
+    "proveedor" : {
+      "nombre" : "Imprenta Tinta Clara",
+      "idFiscal" : "ITC050119XX7"
+    },
+    "receptor" : {
+      "nombre" : "Repostería Luna de Azúcar",
+      "idFiscal" : "RLA190315XX2"
+    },
+    "folio" : "20455",
+    "uuid" : "6E9B3A57-0D24-4F81-9C6B-E5A8021D7F39",
+    "fecha" : "2026-07-15",
+    "fechaImpresa" : "15 de julio de 2026",
+    "moneda" : "MXN",
+    "tipoCambio" : null,
+    "subtotal" : "1325",
+    "descuento" : "132.50",
+    "otrosCargos" : null,
+    "total" : "1383.30",
+    "conceptos" : [ {
+      "descripcion" : "Etiqueta adhesiva 5 cm",
+      "cantidad" : "1000",
+      "unidad" : null,
+      "precio" : "0.85",
+      "importe" : "850",
+      "descuento" : null
+    }, {
+      "descripcion" : "Tarjeta de presentación",
+      "cantidad" : "250",
+      "unidad" : null,
+      "precio" : "1.90",
+      "importe" : "475",
+      "descuento" : null
+    } ],
+    "impuestos" : [ {
+      "nombre" : "IVA",
+      "tasa" : "16",
+      "importe" : "190.80",
+      "retenido" : false
+    } ]
+  }
+}

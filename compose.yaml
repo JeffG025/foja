@@ -1,0 +1,23 @@
+services:
+  foja:
+    build: .
+    # Solo esta computadora: aquí viven tus facturas
+    ports: ["127.0.0.1:8095:8095"]
+    env_file: [{ path: .env, required: false }]
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://bd:5432/foja
+      SPRING_DATASOURCE_USERNAME: foja
+      SPRING_DATASOURCE_PASSWORD: foja
+    volumes: ["archivos:/app/datos"]
+    depends_on: { bd: { condition: service_healthy } }
+    restart: unless-stopped
+  bd:
+    image: postgres:17
+    # Sin puerto hacia afuera: solo la aplicación la alcanza
+    environment: { POSTGRES_USER: foja, POSTGRES_PASSWORD: foja, POSTGRES_DB: foja }
+    volumes: ["bd:/var/lib/postgresql/data"]
+    healthcheck: { test: ["CMD", "pg_isready", "-U", "foja"], interval: 2s, retries: 20 }
+    restart: unless-stopped
+volumes:
+  archivos:
+  bd:

@@ -1,0 +1,47 @@
+{
+  "idioma" : "es",
+  "efecto" : "borroso",
+  "trampa" : "",
+  "datos" : {
+    "tipo" : "ticket",
+    "proveedor" : {
+      "nombre" : "Gasolinera Costa Grande",
+      "idFiscal" : "GCG090814XX3"
+    },
+    "receptor" : {
+      "nombre" : null,
+      "idFiscal" : null
+    },
+    "folio" : "99120",
+    "uuid" : null,
+    "fecha" : "2026-12-02",
+    "fechaImpresa" : "02/12/2026",
+    "moneda" : "MXN",
+    "tipoCambio" : null,
+    "subtotal" : "660.97",
+    "descuento" : null,
+    "otrosCargos" : null,
+    "total" : "766.72",
+    "conceptos" : [ {
+      "descripcion" : "Gasolina regular L",
+      "cantidad" : "28.417",
+      "unidad" : null,
+      "precio" : "23.99",
+      "importe" : "681.72",
+      "descuento" : null
+    }, {
+      "descripcion" : "Aditivo",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : "85",
+      "importe" : "85",
+      "descuento" : null
+    } ],
+    "impuestos" : [ {
+      "nombre" : "IVA",
+      "tasa" : "16",
+      "importe" : "105.75",
+      "retenido" : false
+    } ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "idioma" : "es",
+  "efecto" : "",
+  "trampa" : "",
+  "datos" : {
+    "tipo" : "ticket",
+    "proveedor" : {
+      "nombre" : "Abarrotes Don Chema",
+      "idFiscal" : "ADC080303XX4"
+    },
+    "receptor" : {
+      "nombre" : null,
+      "idFiscal" : null
+    },
+    "folio" : "118734",
+    "uuid" : null,
+    "fecha" : "2026-12-01",
+    "fechaImpresa" : "01/12/2026",
+    "moneda" : "MXN",
+    "tipoCambio" : null,
+    "subtotal" : "347.50",
+    "descuento" : null,
+    "otrosCargos" : null,
+    "total" : "347.50",
+    "conceptos" : [ {
+      "descripcion" : "Huevo 30 piezas",
+      "cantidad" : "2",
+      "unidad" : null,
+      "precio" : "94",
+      "importe" : "188",
+      "descuento" : null
+    }, {
+      "descripcion" : "Azúcar estándar 1 kg",
+      "cantidad" : "5",
+      "unidad" : null,
+      "precio" : "28.50",
+      "importe" : "142.50",
+      "descuento" : null
+    }, {
+      "descripcion" : "Sal de mar 1 kg",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : "17",
+      "importe" : "17",
+      "descuento" : null
+    } ],
+    "impuestos" : [ ]
+  }
+}

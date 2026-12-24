@@ -1,0 +1,47 @@
+{
+  "idioma" : "es",
+  "efecto" : "",
+  "trampa" : "total mal",
+  "datos" : {
+    "tipo" : "factura",
+    "proveedor" : {
+      "nombre" : "Chocolates Monte Cacao, S.A. de C.V.",
+      "idFiscal" : "CMC170425XX8"
+    },
+    "receptor" : {
+      "nombre" : "Repostería Luna de Azúcar",
+      "idFiscal" : "RLA190315XX2"
+    },
+    "folio" : "7703",
+    "uuid" : "E04C7B19-6D2F-4A85-93BE-7F10C5A8D234",
+    "fecha" : "2026-12-05",
+    "fechaImpresa" : "05/12/2026",
+    "moneda" : "MXN",
+    "tipoCambio" : null,
+    "subtotal" : "3266",
+    "descuento" : null,
+    "otrosCargos" : null,
+    "total" : "3978.56",
+    "conceptos" : [ {
+      "descripcion" : "Cobertura semiamarga 1 kg",
+      "cantidad" : "10",
+      "unidad" : null,
+      "precio" : "248",
+      "importe" : "2480",
+      "descuento" : null
+    }, {
+      "descripcion" : "Cocoa alcalina 1 kg",
+      "cantidad" : "4",
+      "unidad" : null,
+      "precio" : "196.50",
+      "importe" : "786",
+      "descuento" : null
+    } ],
+    "impuestos" : [ {
+      "nombre" : "IVA",
+      "tasa" : "16",
+      "importe" : "522.56",
+      "retenido" : false
+    } ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "idioma" : "en",
+  "efecto" : "girado",
+  "trampa" : "",
+  "datos" : {
+    "tipo" : "ticket",
+    "proveedor" : {
+      "nombre" : "Harbor Street Diner",
+      "idFiscal" : null
+    },
+    "receptor" : {
+      "nombre" : null,
+      "idFiscal" : null
+    },
+    "folio" : "2261",
+    "uuid" : null,
+    "fecha" : "2026-10-15",
+    "fechaImpresa" : "10/15/2026",
+    "moneda" : "USD",
+    "tipoCambio" : null,
+    "subtotal" : "49.50",
+    "descuento" : null,
+    "otrosCargos" : "9",
+    "total" : "62.21",
+    "conceptos" : [ {
+      "descripcion" : "Clam chowder",
+      "cantidad" : "2",
+      "unidad" : null,
+      "precio" : null,
+      "importe" : "19",
+      "descuento" : null
+    }, {
+      "descripcion" : "Grilled salmon",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : null,
+      "importe" : "24",
+      "descuento" : null
+    }, {
+      "descripcion" : "Iced tea",
+      "cantidad" : "2",
+      "unidad" : null,
+      "precio" : null,
+      "importe" : "6.50",
+      "descuento" : null
+    } ],
+    "impuestos" : [ {
+      "nombre" : "Sales tax",
+      "tasa" : "7.50",
+      "importe" : "3.71",
+      "retenido" : false
+    } ]
+  }
+}

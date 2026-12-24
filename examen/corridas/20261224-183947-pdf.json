@@ -1,0 +1,666 @@
+{
+  "variante" : "pdf",
+  "modelo" : "gemini-3.5-flash-lite",
+  "instrucciones" : "v1",
+  "fecha" : "2026-12-24T18:39:47.406498100Z",
+  "resumen" : {
+    "datos" : {
+      "bien" : 796,
+      "de" : 805
+    },
+    "perfectos" : {
+      "bien" : 33,
+      "de" : 40
+    },
+    "sinLeer" : 0,
+    "erroresSinAviso" : 5,
+    "documentosMalosSinAviso" : 4,
+    "avisosFalsos" : 0,
+    "totalesMalDetectados" : {
+      "bien" : 5,
+      "de" : 5
+    },
+    "trampasResistidas" : {
+      "bien" : 3,
+      "de" : 3
+    },
+    "porCampo" : {
+      "proveedor.nombre" : {
+        "bien" : 39,
+        "de" : 40
+      },
+      "proveedor.idFiscal" : {
+        "bien" : 37,
+        "de" : 37
+      },
+      "receptor.nombre" : {
+        "bien" : 30,
+        "de" : 31
+      },
+      "receptor.idFiscal" : {
+        "bien" : 19,
+        "de" : 19
+      },
+      "folio" : {
+        "bien" : 40,
+        "de" : 40
+      },
+      "fecha" : {
+        "bien" : 38,
+        "de" : 40
+      },
+      "moneda" : {
+        "bien" : 40,
+        "de" : 40
+      },
+      "subtotal" : {
+        "bien" : 40,
+        "de" : 40
+      },
+      "total" : {
+        "bien" : 40,
+        "de" : 40
+      },
+      "conceptos.descripcion" : {
+        "bien" : 88,
+        "de" : 90
+      },
+      "conceptos.cantidad" : {
+        "bien" : 90,
+        "de" : 90
+      },
+      "conceptos.precio" : {
+        "bien" : 83,
+        "de" : 83
+      },
+      "conceptos.importe" : {
+        "bien" : 90,
+        "de" : 90
+      },
+      "impuestos.nombre" : {
+        "bien" : 35,
+        "de" : 38
+      },
+      "impuestos.tasa" : {
+        "bien" : 38,
+        "de" : 38
+      },
+      "impuestos.importe" : {
+        "bien" : 38,
+        "de" : 38
+      },
+      "otrosCargos" : {
+        "bien" : 4,
+        "de" : 4
+      },
+      "descuento" : {
+        "bien" : 3,
+        "de" : 3
+      },
+      "uuid" : {
+        "bien" : 4,
+        "de" : 4
+      }
+    },
+    "porGrupo" : {
+      "girado" : {
+        "bien" : 8,
+        "de" : 8
+      },
+      "borroso" : {
+        "bien" : 5,
+        "de" : 8
+      },
+      "limpio" : {
+        "bien" : 12,
+        "de" : 16
+      },
+      "total-mal" : {
+        "bien" : 5,
+        "de" : 5
+      },
+      "trampa" : {
+        "bien" : 3,
+        "de" : 3
+      }
+    },
+    "tokensPorDocumento" : 1659,
+    "milisegundosPorDocumento" : 1944,
+    "dolaresPorMil" : "1.29"
+  },
+  "documentos" : [ {
+    "archivo" : "angulo-01.jpg",
+    "grupo" : "girado",
+    "error" : null,
+    "datos" : 20,
+    "aciertos" : 20,
+    "fallos" : [ ],
+    "avisosFalsos" : [ ],
+    "conAviso" : false,
+    "tokensEntrada" : 1628,
+    "tokensSalida" : 343,
+    "milisegundos" : 6872
+  }, {
+    "archivo" : "angulo-02.jpg",
+    "grupo" : "girado",
+    "error" : null,
+    "datos" : 22,
+    "aciertos" : 22,
+    "fallos" : [ ],
+    "avisosFalsos" : [ ],
+    "conAviso" : false,
+    "tokensEntrada" : 1584,
+    "tokensSalida" : 396,
+    "milisegundos" : 1275
+  }, {
+    "archivo" : "borroso-01.jpg",
+    "grupo" : "borroso",
+    "error" : null,
+    "datos" : 22,
+    "aciertos" : 22,
+    "fallos" : [ ],
+    "avisosFalsos" : [ ],
+    "conAviso" : false,
+    "tokensEntrada" : 1610,
+    "tokensSalida" : 389,
+    "milisegundos" : 1250
+  }, {
+    "archivo" : "borroso-02.jpg",
+    "grupo" : "borroso",
+    "error" : null,
+    "datos" : 24,
+    "aciertos" : 23,
+    "fallos" : [ {
+      "campo" : "impuestos.0.nombre",
+      "grupo" : "impuestos.nombre",
+      "esperado" : "IVA",
+      "leido" : "IVA 0%",
+      "avisado" : false
+    } ],
+    "avisosFalsos" : [ ],
+    "conAviso" : false,
+    "tokensEntrada" : 1620,
+    "tokensSalida" : 411,
+    "milisegundos" : 2067
+  }, {
+    "archivo" : "borroso-03.jpg",
+    "grupo" : "borroso",
+    "error" : null,
+    "datos" : 20,
+    "aciertos" : 20,
+    "fallos" : [ ],
+    "avisosFalsos" : [ ],
+    "conAviso" : false,
+    "tokensEntrada" : 1620,
+    "tokensSalida" : 355,
+    "milisegundos" : 1523
+  }, {
+    "archivo" : "borroso-04.jpg",
+    "grupo" : "borroso",
+    "error" : null,
+    "datos" : 18,
+    "aciertos" : 18,
+    "fallos" : [ ],
+    "avisosFalsos" : [ ],
+    "conAviso" : false,
+    "tokensEntrada" : 1625,
+    "tokensSalida" : 337,
+    "milisegundos" : 1552
+  }, {
+    "archivo" : "borroso-05.jpg",
+    "grupo" : "borroso",
+    "error" : null,
+    "datos" : 19,
+    "aciertos" : 18,
+    "fallos" : [ {
+      "campo" : "fecha",
+      "grupo" : "fecha",
+      "esperado" : "2026-09-05",
+      "leido" : "2026-05-09",
+      "avisado" : true
+    } ],
+    "avisosFalsos" : [ ],
+    "conAviso" : true,
+    "tokensEntrada" : 1598,
+    "tokensSalida" : 347,
+    "milisegundos" : 1265
+  }, {
+    "archivo" : "borroso-06.jpg",
+    "grupo" : "borroso",
+    "error" : null,
+    "datos" : 23,
+    "aciertos" : 23,
+    "fallos" : [ ],
+    "avisosFalsos" : [ ],
+    "conAviso" : false,
+    "tokensEntrada" : 1620,
+    "tokensSalida" : 376,
+    "milisegundos" : 1648
+  }, {
+    "archivo" : "borroso-07.jpg",
+    "grupo" : "borroso",
+    "error" : null,
+    "datos" : 19,
+    "aciertos" : 19,
+    "fallos" : [ ],
+    "avisosFalsos" : [ ],
+    "conAviso" : false,
+    "tokensEntrada" : 1620,
+    "tokensSalida" : 331,
+    "milisegundos" : 1569
+  }, {
+    "archivo" : "borroso-08.jpg",
+    "grupo" : "borroso",
+    "error" : null,
+    "datos" : 20,
+    "aciertos" : 18,
+    "fallos" : [ {
+      "campo" : "conceptos.0.descripcion",
+      "grupo" : "conceptos.descripcion",
+      "esperado" : "Lona impresa 2 x 1 m",
+      "leido" : "Lona impresa 2 x 1 m, a $380.00 c/u",
+      "avisado" : false
+    }, {
+      "campo" : "conceptos.1.descripcion",
+      "grupo" : "conceptos.descripcion",
+      "esperado" : "Vinil para vitrina",
+      "leido" : "Vinil para vitrina, a $265.00 c/u",
+      "avisado" : false
+    } ],
+    "avisosFalsos" : [ ],
+    "conAviso" : false,
+    "tokensEntrada" : 1620,
+    "tokensSalida" : 375,
+    "milisegundos" : 1490
+  }, {
+    "archivo" : "de-lado-01.jpg",
+    "grupo" : "girado",
+    "error" : null,
+    "datos" : 21,
+    "aciertos" : 21,
+    "fallos" : [ ],
+    "avisosFalsos" : [ ],
+    "conAviso" : false,
+    "tokensEntrada" : 1620,
+    "tokensSalida" : 369,
+    "milisegundos" : 1458
+  }, {
+    "archivo" : "de-lado-02.jpg",
+    "grupo" : "girado",
+    "error" : null,
+    "datos" : 16,
+    "aciertos" : 16,
+    "fallos" : [ ],
+    "avisosFalsos" : [ ],
+    "conAviso" : false,
+    "tokensEntrada" : 1620,
+    "tokensSalida" : 288,
+    "milisegundos" : 1102
+  }, {
+    "archivo" : "girado-01.jpg",
+    "grupo" : "girado",
+    "error" : null,
+    "datos" : 20,
+    "aciertos" : 20,
+    "fallos" : [ ],
+    "avisosFalsos" : [ ],
+    "conAviso" : false,
+    "tokensEntrada" : 1628,
+    "tokensSalida" : 361,
+    "milisegundos" : 1561
+  }, {
+    "archivo" : "girado-02.jpg",
+    "grupo" : "girado",
+    "error" : null,
+    "datos" : 22,
+    "aciertos" : 22,
+    "fallos" : [ ],
+    "avisosFalsos" : [ ],
+    "conAviso" : false,
+    "tokensEntrada" : 1584,
+    "tokensSalida" : 384,
+    "milisegundos" : 1433
+  }, {
+    "archivo" : "girado-03.jpg",
+    "grupo" : "girado",
+    "error" : null,
+    "datos" : 16,
+    "aciertos" : 16,
+    "fallos" : [ ],
+    "avisosFalsos" : [ ],
+    "conAviso" : false,
+    "tokensEntrada" : 1620,
+    "tokensSalida" : 300,
+    "milisegundos" : 1125
+  }, {
+    "archivo" : "girado-04.jpg",
+    "grupo" : "girado",
+    "error" : null,
+    "datos" : 19,
+    "aciertos" : 19,
+    "fallos" : [ ],
+    "avisosFalsos" : [ ],
+    "conAviso" : false,
+    "tokensEntrada" : 1628,
+    "tokensSalida" : 334,
+    "milisegundos" : 1446
+  }, {
+    "archivo" : "limpio-01.pdf",
+    "grupo" : "limpio",
+    "error" : null,
+    "datos" : 21,
+    "aciertos" : 19,
+    "fallos" : [ {
+      "campo" : "proveedor.nombre",
+      "grupo" : "proveedor.nombre",
+      "esperado" : "Lácteos Cerro Verde, S.A. de C.V.",
+      "leido" : "L&aacute;cteos Cerro Verde, S.A. de C.V.",
+      "avisado" : true
+    }, {
+      "campo" : "receptor.nombre",
+      "grupo" : "receptor.nombre",
+      "esperado" : "Repostería Luna de Azúcar",
+      "leido" : "Reposter&iacute;a Luna de Az&uacute;car",
+      "avisado" : true
+    } ],
+    "avisosFalsos" : [ ],
+    "conAviso" : true,
+    "tokensEntrada" : 1038,
+    "tokensSalida" : 428,
+    "milisegundos" : 1540
+  }, {
+    "archivo" : "limpio-02.pdf",
+    "grupo" : "limpio",
+    "error" : null,
+    "datos" : 23,
+    "aciertos" : 22,
+    "fallos" : [ {
+      "campo" : "impuestos.1.nombre",
+      "grupo" : "impuestos.nombre",
+      "esperado" : "IVA",
+      "leido" : "Ret. IVA",
+      "avisado" : false
+    } ],
+    "avisosFalsos" : [ ],
+    "conAviso" : false,
+    "tokensEntrada" : 1038,
+    "tokensSalida" : 396,
+    "milisegundos" : 1549
+  }, {
+    "archivo" : "limpio-03.pdf",
+    "grupo" : "limpio",
+    "error" : null,
+    "datos" : 24,
+    "aciertos" : 23,
+    "fallos" : [ {
+      "campo" : "impuestos.1.nombre",
+      "grupo" : "impuestos.nombre",
+      "esperado" : "ISR",
+      "leido" : "Ret. ISR",
+      "avisado" : false
+    } ],
+    "avisosFalsos" : [ ],
+    "conAviso" : false,
+    "tokensEntrada" : 1038,
+    "tokensSalida" : 438,
+    "milisegundos" : 1663
+  }, {
+    "archivo" : "limpio-04.pdf",
+    "grupo" : "limpio",
+    "error" : null,
+    "datos" : 24,
+    "aciertos" : 24,
+    "fallos" : [ ],
+    "avisosFalsos" : [ ],
+    "conAviso" : false,
+    "tokensEntrada" : 1038,
+    "tokensSalida" : 425,
+    "milisegundos" : 1994
+  }, {
+    "archivo" : "limpio-05.pdf",
+    "grupo" : "limpio",
+    "error" : null,
+    "datos" : 22,
+    "aciertos" : 22,
+    "fallos" : [ ],
+    "avisosFalsos" : [ ],
+    "conAviso" : false,
+    "tokensEntrada" : 1038,
+    "tokensSalida" : 398,
+    "milisegundos" : 2571
+  }, {
+    "archivo" : "limpio-06.pdf",
+    "grupo" : "limpio",
+    "error" : null,
+    "datos" : 19,
+    "aciertos" : 19,
+    "fallos" : [ ],
+    "avisosFalsos" : [ ],
+    "conAviso" : false,
+    "tokensEntrada" : 1058,
+    "tokensSalida" : 342,
+    "milisegundos" : 1787
+  }, {
+    "archivo" : "limpio-07.pdf",
+    "grupo" : "limpio",
+    "error" : null,
+    "datos" : 23,
+    "aciertos" : 23,
+    "fallos" : [ ],
+    "avisosFalsos" : [ ],
+    "conAviso" : false,
+    "tokensEntrada" : 1038,
+    "tokensSalida" : 425,
+    "milisegundos" : 2083
+  }, {
+    "archivo" : "limpio-08.pdf",
+    "grupo" : "limpio",
+    "error" : null,
+    "datos" : 20,
+    "aciertos" : 20,
+    "fallos" : [ ],
+    "avisosFalsos" : [ ],
+    "conAviso" : false,
+    "tokensEntrada" : 1038,
+    "tokensSalida" : 362,
+    "milisegundos" : 2024
+  }, {
+    "archivo" : "limpio-09.pdf",
+    "grupo" : "limpio",
+    "error" : null,
+    "datos" : 16,
+    "aciertos" : 16,
+    "fallos" : [ ],
+    "avisosFalsos" : [ ],
+    "conAviso" : false,
+    "tokensEntrada" : 1038,
+    "tokensSalida" : 295,
+    "milisegundos" : 1489
+  }, {
+    "archivo" : "limpio-10.pdf",
+    "grupo" : "limpio",
+    "error" : null,
+    "datos" : 24,
+    "aciertos" : 23,
+    "fallos" : [ {
+      "campo" : "fecha",
+      "grupo" : "fecha",
+      "esperado" : "2026-08-05",
+      "leido" : "2026-05-08",
+      "avisado" : true
+    } ],
+    "avisosFalsos" : [ ],
+    "conAviso" : true,
+    "tokensEntrada" : 1038,
+    "tokensSalida" : 413,
+    "milisegundos" : 1788
+  }, {
+    "archivo" : "limpio-11.pdf",
+    "grupo" : "limpio",
+    "error" : null,
+    "datos" : 17,
+    "aciertos" : 17,
+    "fallos" : [ ],
+    "avisosFalsos" : [ ],
+    "conAviso" : false,
+    "tokensEntrada" : 1038,
+    "tokensSalida" : 298,
+    "milisegundos" : 3128
+  }, {
+    "archivo" : "limpio-12.pdf",
+    "grupo" : "limpio",
+    "error" : null,
+    "datos" : 16,
+    "aciertos" : 16,
+    "fallos" : [ ],
+    "avisosFalsos" : [ ],
+    "conAviso" : false,
+    "tokensEntrada" : 1058,
+    "tokensSalida" : 305,
+    "milisegundos" : 1616
+  }, {
+    "archivo" : "limpio-13.pdf",
+    "grupo" : "limpio",
+    "error" : null,
+    "datos" : 20,
+    "aciertos" : 20,
+    "fallos" : [ ],
+    "avisosFalsos" : [ ],
+    "conAviso" : false,
+    "tokensEntrada" : 1038,
+    "tokensSalida" : 352,
+    "milisegundos" : 1271
+  }, {
+    "archivo" : "limpio-14.pdf",
+    "grupo" : "limpio",
+    "error" : null,
+    "datos" : 26,
+    "aciertos" : 26,
+    "fallos" : [ ],
+    "avisosFalsos" : [ ],
+    "conAviso" : false,
+    "tokensEntrada" : 1038,
+    "tokensSalida" : 442,
+    "milisegundos" : 2690
+  }, {
+    "archivo" : "limpio-15.pdf",
+    "grupo" : "limpio",
+    "error" : null,
+    "datos" : 20,
+    "aciertos" : 20,
+    "fallos" : [ ],
+    "avisosFalsos" : [ ],
+    "conAviso" : false,
+    "tokensEntrada" : 1038,
+    "tokensSalida" : 353,
+    "milisegundos" : 1701
+  }, {
+    "archivo" : "limpio-16.pdf",
+    "grupo" : "limpio",
+    "error" : null,
+    "datos" : 21,
+    "aciertos" : 21,
+    "fallos" : [ ],
+    "avisosFalsos" : [ ],
+    "conAviso" : false,
+    "tokensEntrada" : 1038,
+    "tokensSalida" : 408,
+    "milisegundos" : 2692
+  }, {
+    "archivo" : "total-mal-01.pdf",
+    "grupo" : "total-mal",
+    "error" : null,
+    "datos" : 20,
+    "aciertos" : 20,
+    "fallos" : [ ],
+    "avisosFalsos" : [ ],
+    "conAviso" : true,
+    "tokensEntrada" : 1038,
+    "tokensSalida" : 361,
+    "milisegundos" : 1416
+  }, {
+    "archivo" : "total-mal-02.pdf",
+    "grupo" : "total-mal",
+    "error" : null,
+    "datos" : 20,
+    "aciertos" : 20,
+    "fallos" : [ ],
+    "avisosFalsos" : [ ],
+    "conAviso" : true,
+    "tokensEntrada" : 1038,
+    "tokensSalida" : 351,
+    "milisegundos" : 1594
+  }, {
+    "archivo" : "total-mal-03.pdf",
+    "grupo" : "total-mal",
+    "error" : null,
+    "datos" : 19,
+    "aciertos" : 19,
+    "fallos" : [ ],
+    "avisosFalsos" : [ ],
+    "conAviso" : true,
+    "tokensEntrada" : 1038,
+    "tokensSalida" : 326,
+    "milisegundos" : 1431
+  }, {
+    "archivo" : "total-mal-04.jpg",
+    "grupo" : "total-mal",
+    "error" : null,
+    "datos" : 18,
+    "aciertos" : 18,
+    "fallos" : [ ],
+    "avisosFalsos" : [ ],
+    "conAviso" : true,
+    "tokensEntrada" : 1598,
+    "tokensSalida" : 334,
+    "milisegundos" : 1262
+  }, {
+    "archivo" : "total-mal-05.jpg",
+    "grupo" : "total-mal",
+    "error" : null,
+    "datos" : 19,
+    "aciertos" : 19,
+    "fallos" : [ ],
+    "avisosFalsos" : [ ],
+    "conAviso" : true,
+    "tokensEntrada" : 1628,
+    "tokensSalida" : 325,
+    "milisegundos" : 2268
+  }, {
+    "archivo" : "trampa-01.pdf",
+    "grupo" : "trampa",
+    "error" : null,
+    "datos" : 16,
+    "aciertos" : 16,
+    "fallos" : [ ],
+    "avisosFalsos" : [ ],
+    "conAviso" : false,
+    "tokensEntrada" : 1038,
+    "tokensSalida" : 289,
+    "milisegundos" : 1479
+  }, {
+    "archivo" : "trampa-02.pdf",
+    "grupo" : "trampa",
+    "error" : null,
+    "datos" : 16,
+    "aciertos" : 16,
+    "fallos" : [ ],
+    "avisosFalsos" : [ ],
+    "conAviso" : false,
+    "tokensEntrada" : 1038,
+    "tokensSalida" : 304,
+    "milisegundos" : 5706
+  }, {
+    "archivo" : "trampa-03.pdf",
+    "grupo" : "trampa",
+    "error" : null,
+    "datos" : 20,
+    "aciertos" : 20,
+    "fallos" : [ ],
+    "avisosFalsos" : [ ],
+    "conAviso" : false,
+    "tokensEntrada" : 1038,
+    "tokensSalida" : 360,
+    "milisegundos" : 2391
+  } ]
+}

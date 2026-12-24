@@ -1,0 +1,47 @@
+{
+  "idioma" : "en",
+  "efecto" : "girado",
+  "trampa" : "",
+  "datos" : {
+    "tipo" : "ticket",
+    "proveedor" : {
+      "nombre" : "Sunrise Bagels",
+      "idFiscal" : null
+    },
+    "receptor" : {
+      "nombre" : null,
+      "idFiscal" : null
+    },
+    "folio" : "118",
+    "uuid" : null,
+    "fecha" : "2026-08-10",
+    "fechaImpresa" : "08/10/2026",
+    "moneda" : "USD",
+    "tipoCambio" : null,
+    "subtotal" : "16.60",
+    "descuento" : null,
+    "otrosCargos" : "3",
+    "total" : "20.93",
+    "conceptos" : [ {
+      "descripcion" : "Everything bagel",
+      "cantidad" : "3",
+      "unidad" : null,
+      "precio" : null,
+      "importe" : "7.80",
+      "descuento" : null
+    }, {
+      "descripcion" : "Cold brew",
+      "cantidad" : "2",
+      "unidad" : null,
+      "precio" : null,
+      "importe" : "8.80",
+      "descuento" : null
+    } ],
+    "impuestos" : [ {
+      "nombre" : "Sales tax",
+      "tasa" : "8",
+      "importe" : "1.33",
+      "retenido" : false
+    } ]
+  }
+}

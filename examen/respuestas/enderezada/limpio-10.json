@@ -1,0 +1,10 @@
+{
+  "huella" : "c260db5ee5e3386acfa215c7f385ca729d8a1d3d70bafa05bdb509bdf7b0344a",
+  "modelo" : "gemini-3.5-flash-lite",
+  "instrucciones" : "v1",
+  "respuesta" : "{\n  \"type\": \"factura\",\n  \"supplier\": \"Riverbend Baking Wholesale\",\n  \"supplier_tax_id\": \"00-3108826\",\n  \"customer\": \"Repostería Luna de Azúcar\",\n  \"customer_tax_id\": null,\n  \"number\": \"RB-44019\",\n  \"uuid\": null,\n  \"date_printed\": \"08/05/2026\",\n  \"date\": \"2026-08-05\",\n  \"currency\": \"USD\",\n  \"lines\": [\n    {\n      \"description\": \"Almond flour, 25 lb\",\n      \"quantity\": 4,\n      \"unit_price\": 132.80,\n      \"amount\": 531.20\n    },\n    {\n      \"description\": \"Parchment sheets, 100 ct\",\n      \"quantity\": 10,\n      \"unit_price\": 11.25,\n      \"amount\": 112.50\n    },\n    {\n      \"description\": \"Dark chocolate chips, 10 lb\",\n      \"quantity\": 2,\n      \"unit_price\": 64.99,\n      \"amount\": 129.98\n    }\n  ],\n  \"subtotal\": 773.68,\n  \"discount\": null,\n  \"other_charges\": 48.00,\n  \"taxes\": [\n    {\n      \"name\": \"Sales tax\",\n      \"rate\": 4.75,\n      \"amount\": 36.75,\n      \"withheld\": false\n    }\n  ],\n  \"total\": 858.43\n}",
+  "error" : null,
+  "tokensEntrada" : 1620,
+  "tokensSalida" : 413,
+  "milisegundos" : 1840
+}

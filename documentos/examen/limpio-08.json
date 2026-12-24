@@ -1,0 +1,47 @@
+{
+  "idioma" : "es",
+  "efecto" : "",
+  "trampa" : "",
+  "datos" : {
+    "tipo" : "factura",
+    "proveedor" : {
+      "nombre" : "Software Colibrí, S.A.P.I. de C.V.",
+      "idFiscal" : "SCO210308XX8"
+    },
+    "receptor" : {
+      "nombre" : "Repostería Luna de Azúcar",
+      "idFiscal" : "RLA190315XX2"
+    },
+    "folio" : "SC-2026-774",
+    "uuid" : null,
+    "fecha" : "2026-10-31",
+    "fechaImpresa" : "2026-10-31",
+    "moneda" : "USD",
+    "tipoCambio" : null,
+    "subtotal" : "321",
+    "descuento" : null,
+    "otrosCargos" : null,
+    "total" : "372.36",
+    "conceptos" : [ {
+      "descripcion" : "Suscripción punto de venta, anual",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : "249",
+      "importe" : "249",
+      "descuento" : null
+    }, {
+      "descripcion" : "Usuario adicional",
+      "cantidad" : "2",
+      "unidad" : null,
+      "precio" : "36",
+      "importe" : "72",
+      "descuento" : null
+    } ],
+    "impuestos" : [ {
+      "nombre" : "IVA",
+      "tasa" : "16",
+      "importe" : "51.36",
+      "retenido" : false
+    } ]
+  }
+}

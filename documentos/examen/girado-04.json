@@ -1,0 +1,47 @@
+{
+  "idioma" : "en",
+  "efecto" : "girado",
+  "trampa" : "",
+  "datos" : {
+    "tipo" : "factura",
+    "proveedor" : {
+      "nombre" : "Bright Oak Electric",
+      "idFiscal" : "00-7164028"
+    },
+    "receptor" : {
+      "nombre" : "Repostería Luna de Azúcar",
+      "idFiscal" : null
+    },
+    "folio" : "BO-2250",
+    "uuid" : null,
+    "fecha" : "2026-09-29",
+    "fechaImpresa" : "Sep 29, 2026",
+    "moneda" : "USD",
+    "tipoCambio" : null,
+    "subtotal" : "303.65",
+    "descuento" : null,
+    "otrosCargos" : null,
+    "total" : "321.87",
+    "conceptos" : [ {
+      "descripcion" : "Outlet installation",
+      "cantidad" : "3",
+      "unidad" : null,
+      "precio" : "95",
+      "importe" : "285",
+      "descuento" : null
+    }, {
+      "descripcion" : "Breaker, 20 A",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : "18.65",
+      "importe" : "18.65",
+      "descuento" : null
+    } ],
+    "impuestos" : [ {
+      "nombre" : "Sales tax",
+      "tasa" : "6",
+      "importe" : "18.22",
+      "retenido" : false
+    } ]
+  }
+}

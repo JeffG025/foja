@@ -1,0 +1,42 @@
+{
+  "idioma" : "en",
+  "efecto" : "de lado",
+  "trampa" : "",
+  "datos" : {
+    "tipo" : "factura",
+    "proveedor" : {
+      "nombre" : "Granite Peak Storage",
+      "idFiscal" : "00-3350972"
+    },
+    "receptor" : {
+      "nombre" : "Repostería Luna de Azúcar",
+      "idFiscal" : null
+    },
+    "folio" : "GP-01188",
+    "uuid" : null,
+    "fecha" : "2026-12-04",
+    "fechaImpresa" : "Dec 4, 2026",
+    "moneda" : "USD",
+    "tipoCambio" : null,
+    "subtotal" : "157",
+    "descuento" : null,
+    "otrosCargos" : null,
+    "total" : "157",
+    "conceptos" : [ {
+      "descripcion" : "Unit 10x10, December",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : "145",
+      "importe" : "145",
+      "descuento" : null
+    }, {
+      "descripcion" : "Insurance",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : "12",
+      "importe" : "12",
+      "descuento" : null
+    } ],
+    "impuestos" : [ ]
+  }
+}

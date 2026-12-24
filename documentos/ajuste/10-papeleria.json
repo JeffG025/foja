@@ -1,0 +1,54 @@
+{
+  "idioma" : "es",
+  "efecto" : "de lado",
+  "trampa" : "",
+  "datos" : {
+    "tipo" : "factura",
+    "proveedor" : {
+      "nombre" : "Papelería El Compás",
+      "idFiscal" : "PEC060721XX5"
+    },
+    "receptor" : {
+      "nombre" : "Repostería Luna de Azúcar",
+      "idFiscal" : "RLA190315XX2"
+    },
+    "folio" : "B-771",
+    "uuid" : null,
+    "fecha" : "2026-09-17",
+    "fechaImpresa" : "17/09/2026",
+    "moneda" : "MXN",
+    "tipoCambio" : null,
+    "subtotal" : "789.50",
+    "descuento" : null,
+    "otrosCargos" : null,
+    "total" : "915.82",
+    "conceptos" : [ {
+      "descripcion" : "Papel opalina carta, 100 hojas",
+      "cantidad" : "2",
+      "unidad" : null,
+      "precio" : "139",
+      "importe" : "278",
+      "descuento" : null
+    }, {
+      "descripcion" : "Marcador permanente",
+      "cantidad" : "5",
+      "unidad" : null,
+      "precio" : "24.50",
+      "importe" : "122.50",
+      "descuento" : null
+    }, {
+      "descripcion" : "Tinta para impresora, negro",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : "389",
+      "importe" : "389",
+      "descuento" : null
+    } ],
+    "impuestos" : [ {
+      "nombre" : "IVA",
+      "tasa" : "16",
+      "importe" : "126.32",
+      "retenido" : false
+    } ]
+  }
+}

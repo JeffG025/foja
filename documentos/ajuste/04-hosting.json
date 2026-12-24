@@ -1,0 +1,49 @@
+{
+  "idioma" : "en",
+  "efecto" : "",
+  "trampa" : "",
+  "datos" : {
+    "tipo" : "factura",
+    "proveedor" : {
+      "nombre" : "Blue Fern Hosting LLC",
+      "idFiscal" : "00-4410275"
+    },
+    "receptor" : {
+      "nombre" : "Repostería Luna de Azúcar",
+      "idFiscal" : null
+    },
+    "folio" : "INV-88213",
+    "uuid" : null,
+    "fecha" : "2026-11-03",
+    "fechaImpresa" : "Nov 3, 2026",
+    "moneda" : "USD",
+    "tipoCambio" : null,
+    "subtotal" : "45.98",
+    "descuento" : null,
+    "otrosCargos" : null,
+    "total" : "45.98",
+    "conceptos" : [ {
+      "descripcion" : "Business hosting plan, monthly",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : "24",
+      "importe" : "24",
+      "descuento" : null
+    }, {
+      "descripcion" : "Extra mailbox",
+      "cantidad" : "2",
+      "unidad" : null,
+      "precio" : "3.50",
+      "importe" : "7",
+      "descuento" : null
+    }, {
+      "descripcion" : "Domain renewal, 1 year",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : "14.98",
+      "importe" : "14.98",
+      "descuento" : null
+    } ],
+    "impuestos" : [ ]
+  }
+}

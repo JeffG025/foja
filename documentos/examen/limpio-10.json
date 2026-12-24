@@ -1,0 +1,54 @@
+{
+  "idioma" : "en",
+  "efecto" : "",
+  "trampa" : "",
+  "datos" : {
+    "tipo" : "factura",
+    "proveedor" : {
+      "nombre" : "Riverbend Baking Wholesale",
+      "idFiscal" : "00-3108826"
+    },
+    "receptor" : {
+      "nombre" : "Repostería Luna de Azúcar",
+      "idFiscal" : null
+    },
+    "folio" : "RB-44019",
+    "uuid" : null,
+    "fecha" : "2026-08-05",
+    "fechaImpresa" : "08/05/2026",
+    "moneda" : "USD",
+    "tipoCambio" : null,
+    "subtotal" : "773.68",
+    "descuento" : null,
+    "otrosCargos" : "48",
+    "total" : "858.43",
+    "conceptos" : [ {
+      "descripcion" : "Almond flour, 25 lb",
+      "cantidad" : "4",
+      "unidad" : null,
+      "precio" : "132.80",
+      "importe" : "531.20",
+      "descuento" : null
+    }, {
+      "descripcion" : "Parchment sheets, 100 ct",
+      "cantidad" : "10",
+      "unidad" : null,
+      "precio" : "11.25",
+      "importe" : "112.50",
+      "descuento" : null
+    }, {
+      "descripcion" : "Dark chocolate chips, 10 lb",
+      "cantidad" : "2",
+      "unidad" : null,
+      "precio" : "64.99",
+      "importe" : "129.98",
+      "descuento" : null
+    } ],
+    "impuestos" : [ {
+      "nombre" : "Sales tax",
+      "tasa" : "4.75",
+      "importe" : "36.75",
+      "retenido" : false
+    } ]
+  }
+}

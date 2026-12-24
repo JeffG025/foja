@@ -1,0 +1,10 @@
+{
+  "huella" : "6bada28a69cea48bfb8965e14ea0a20ee344fd3cf78112dfe12df8874598eff0",
+  "modelo" : "gemini-3.5-flash-lite",
+  "instrucciones" : "v1",
+  "respuesta" : "{\n  \"type\": \"factura\",\n  \"supplier\": \"Vinos y Licores El Faro, S.A. de C.V.\",\n  \"supplier_tax_id\": \"VLF020914XX6\",\n  \"customer\": \"Repostería Luna de Azúcar\",\n  \"customer_tax_id\": \"RLA190315XX2\",\n  \"number\": \"V-5512\",\n  \"uuid\": null,\n  \"date_printed\": \"25/11/2026\",\n  \"date\": \"2026-11-25\",\n  \"currency\": \"MXN\",\n  \"lines\": [\n    {\n      \"description\": \"Ron añejo para repostería 1 L\",\n      \"quantity\": 2,\n      \"unit_price\": 286.0,\n      \"amount\": 572.0\n    },\n    {\n      \"description\": \"Licor de naranja 750 ml\",\n      \"quantity\": 1,\n      \"unit_price\": 342.0,\n      \"amount\": 342.0\n    }\n  ],\n  \"subtotal\": 914.0,\n  \"discount\": null,\n  \"other_charges\": null,\n  \"taxes\": [\n    {\n      \"name\": \"IEPS\",\n      \"rate\": 53.0,\n      \"amount\": 484.42,\n      \"withheld\": false\n    },\n    {\n      \"name\": \"IVA\",\n      \"rate\": 16.0,\n      \"amount\": 223.75,\n      \"withheld\": false\n    }\n  ],\n  \"total\": 1622.17\n}",
+  "error" : null,
+  "tokensEntrada" : 1620,
+  "tokensSalida" : 420,
+  "milisegundos" : 4314
+}

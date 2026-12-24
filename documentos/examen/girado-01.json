@@ -1,0 +1,47 @@
+{
+  "idioma" : "es",
+  "efecto" : "girado",
+  "trampa" : "",
+  "datos" : {
+    "tipo" : "factura",
+    "proveedor" : {
+      "nombre" : "Gas del Litoral, S.A. de C.V.",
+      "idFiscal" : "GLI980427XX6"
+    },
+    "receptor" : {
+      "nombre" : "Repostería Luna de Azúcar",
+      "idFiscal" : "RLA190315XX2"
+    },
+    "folio" : "G-120984",
+    "uuid" : null,
+    "fecha" : "2026-11-18",
+    "fechaImpresa" : "18/11/2026",
+    "moneda" : "MXN",
+    "tipoCambio" : null,
+    "subtotal" : "730.20",
+    "descuento" : null,
+    "otrosCargos" : null,
+    "total" : "847.03",
+    "conceptos" : [ {
+      "descripcion" : "Gas L.P., litro",
+      "cantidad" : "60",
+      "unidad" : null,
+      "precio" : "11.42",
+      "importe" : "685.20",
+      "descuento" : null
+    }, {
+      "descripcion" : "Servicio de llenado",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : "45",
+      "importe" : "45",
+      "descuento" : null
+    } ],
+    "impuestos" : [ {
+      "nombre" : "IVA",
+      "tasa" : "16",
+      "importe" : "116.83",
+      "retenido" : false
+    } ]
+  }
+}

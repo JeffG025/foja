@@ -1,0 +1,54 @@
+{
+  "idioma" : "es",
+  "efecto" : "borroso",
+  "trampa" : "",
+  "datos" : {
+    "tipo" : "ticket",
+    "proveedor" : {
+      "nombre" : "Ferretería La Tuerca",
+      "idFiscal" : "FLT070816XX1"
+    },
+    "receptor" : {
+      "nombre" : null,
+      "idFiscal" : null
+    },
+    "folio" : "55120",
+    "uuid" : null,
+    "fecha" : "2026-10-19",
+    "fechaImpresa" : "19/10/2026",
+    "moneda" : "MXN",
+    "tipoCambio" : null,
+    "subtotal" : "290.52",
+    "descuento" : null,
+    "otrosCargos" : null,
+    "total" : "337",
+    "conceptos" : [ {
+      "descripcion" : "Extensión eléctrica 5 m",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : "139",
+      "importe" : "139",
+      "descuento" : null
+    }, {
+      "descripcion" : "Foco LED 9 W",
+      "cantidad" : "4",
+      "unidad" : null,
+      "precio" : "38.50",
+      "importe" : "154",
+      "descuento" : null
+    }, {
+      "descripcion" : "Cinta de aislar",
+      "cantidad" : "2",
+      "unidad" : null,
+      "precio" : "22",
+      "importe" : "44",
+      "descuento" : null
+    } ],
+    "impuestos" : [ {
+      "nombre" : "IVA",
+      "tasa" : "16",
+      "importe" : "46.48",
+      "retenido" : false
+    } ]
+  }
+}

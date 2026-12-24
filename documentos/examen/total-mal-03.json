@@ -1,0 +1,47 @@
+{
+  "idioma" : "en",
+  "efecto" : "",
+  "trampa" : "total mal",
+  "datos" : {
+    "tipo" : "factura",
+    "proveedor" : {
+      "nombre" : "Stonebridge Couriers",
+      "idFiscal" : "00-4027715"
+    },
+    "receptor" : {
+      "nombre" : "Repostería Luna de Azúcar",
+      "idFiscal" : null
+    },
+    "folio" : "SC-9914",
+    "uuid" : null,
+    "fecha" : "2026-09-16",
+    "fechaImpresa" : "Sep 16, 2026",
+    "moneda" : "USD",
+    "tipoCambio" : null,
+    "subtotal" : "111.30",
+    "descuento" : null,
+    "otrosCargos" : null,
+    "total" : "161.87",
+    "conceptos" : [ {
+      "descripcion" : "Local delivery",
+      "cantidad" : "7",
+      "unidad" : null,
+      "precio" : "14.50",
+      "importe" : "101.50",
+      "descuento" : null
+    }, {
+      "descripcion" : "Fuel surcharge",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : "9.80",
+      "importe" : "9.80",
+      "descuento" : null
+    } ],
+    "impuestos" : [ {
+      "nombre" : "Sales tax",
+      "tasa" : "5",
+      "importe" : "5.57",
+      "retenido" : false
+    } ]
+  }
+}

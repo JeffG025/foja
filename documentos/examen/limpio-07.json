@@ -1,0 +1,52 @@
+{
+  "idioma" : "es",
+  "efecto" : "",
+  "trampa" : "",
+  "datos" : {
+    "tipo" : "factura",
+    "proveedor" : {
+      "nombre" : "Vinos y Licores El Faro, S.A. de C.V.",
+      "idFiscal" : "VLF020914XX6"
+    },
+    "receptor" : {
+      "nombre" : "Repostería Luna de Azúcar",
+      "idFiscal" : "RLA190315XX2"
+    },
+    "folio" : "V-5512",
+    "uuid" : null,
+    "fecha" : "2026-11-25",
+    "fechaImpresa" : "25/11/2026",
+    "moneda" : "MXN",
+    "tipoCambio" : null,
+    "subtotal" : "914",
+    "descuento" : null,
+    "otrosCargos" : null,
+    "total" : "1622.17",
+    "conceptos" : [ {
+      "descripcion" : "Ron añejo para repostería 1 L",
+      "cantidad" : "2",
+      "unidad" : null,
+      "precio" : "286",
+      "importe" : "572",
+      "descuento" : null
+    }, {
+      "descripcion" : "Licor de naranja 750 ml",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : "342",
+      "importe" : "342",
+      "descuento" : null
+    } ],
+    "impuestos" : [ {
+      "nombre" : "IEPS",
+      "tasa" : "53",
+      "importe" : "484.42",
+      "retenido" : false
+    }, {
+      "nombre" : "IVA",
+      "tasa" : "16",
+      "importe" : "223.75",
+      "retenido" : false
+    } ]
+  }
+}

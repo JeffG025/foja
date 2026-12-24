@@ -1,0 +1,54 @@
+{
+  "idioma" : "en",
+  "efecto" : "borroso",
+  "trampa" : "",
+  "datos" : {
+    "tipo" : "ticket",
+    "proveedor" : {
+      "nombre" : "Pier 9 Seafood Shack",
+      "idFiscal" : null
+    },
+    "receptor" : {
+      "nombre" : null,
+      "idFiscal" : null
+    },
+    "folio" : "7743",
+    "uuid" : null,
+    "fecha" : "2026-09-05",
+    "fechaImpresa" : "09/05/2026",
+    "moneda" : "USD",
+    "tipoCambio" : null,
+    "subtotal" : "25.75",
+    "descuento" : null,
+    "otrosCargos" : "5",
+    "total" : "32.42",
+    "conceptos" : [ {
+      "descripcion" : "Fish tacos",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : null,
+      "importe" : "13.75",
+      "descuento" : null
+    }, {
+      "descripcion" : "Lemonade",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : null,
+      "importe" : "3.50",
+      "descuento" : null
+    }, {
+      "descripcion" : "Side of fries",
+      "cantidad" : "2",
+      "unidad" : null,
+      "precio" : null,
+      "importe" : "8.50",
+      "descuento" : null
+    } ],
+    "impuestos" : [ {
+      "nombre" : "Sales tax",
+      "tasa" : "6.50",
+      "importe" : "1.67",
+      "retenido" : false
+    } ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "huella" : "6ec3504db2d238da0b7d2da8e1e92a5c63428d97166797ba0daeb8fce324f84f",
+  "modelo" : "gemini-3.5-flash-lite",
+  "instrucciones" : "v1",
+  "respuesta" : "{\n  \"type\": \"ticket\",\n  \"supplier\": \"Abarrotes Don Chema\",\n  \"supplier_tax_id\": \"ADC080303XX4\",\n  \"customer\": null,\n  \"customer_tax_id\": null,\n  \"number\": \"118734\",\n  \"uuid\": null,\n  \"date_printed\": \"01/12/2026\",\n  \"date\": \"2026-12-01\",\n  \"currency\": \"MXN\",\n  \"lines\": [\n    {\n      \"description\": \"HUEVO 30 PIEZAS\",\n      \"quantity\": 2,\n      \"unit_price\": 94.0,\n      \"amount\": 188.0\n    },\n    {\n      \"description\": \"AZÚCAR ESTÁNDAR 1 KG\",\n      \"quantity\": 5,\n      \"unit_price\": 28.5,\n      \"amount\": 142.5\n    },\n    {\n      \"description\": \"SAL DE MAR 1 KG\",\n      \"quantity\": 1,\n      \"unit_price\": 17.0,\n      \"amount\": 17.0\n    }\n  ],\n  \"subtotal\": 347.5,\n  \"discount\": null,\n  \"other_charges\": null,\n  \"taxes\": [],\n  \"total\": 347.5\n}",
+  "error" : null,
+  "tokensEntrada" : 1610,
+  "tokensSalida" : 342,
+  "milisegundos" : 1826
+}

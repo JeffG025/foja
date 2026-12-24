@@ -1,0 +1,42 @@
+{
+  "idioma" : "en",
+  "efecto" : "",
+  "trampa" : "",
+  "datos" : {
+    "tipo" : "factura",
+    "proveedor" : {
+      "nombre" : "Quiet Harbor Accounting PC",
+      "idFiscal" : "00-8817350"
+    },
+    "receptor" : {
+      "nombre" : "Repostería Luna de Azúcar",
+      "idFiscal" : null
+    },
+    "folio" : "2026-318",
+    "uuid" : null,
+    "fecha" : "2026-10-02",
+    "fechaImpresa" : "October 2, 2026",
+    "moneda" : "USD",
+    "tipoCambio" : null,
+    "subtotal" : "600",
+    "descuento" : "60",
+    "otrosCargos" : null,
+    "total" : "540",
+    "conceptos" : [ {
+      "descripcion" : "Quarterly bookkeeping",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : "480",
+      "importe" : "480",
+      "descuento" : null
+    }, {
+      "descripcion" : "Sales tax filing",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : "120",
+      "importe" : "120",
+      "descuento" : null
+    } ],
+    "impuestos" : [ ]
+  }
+}

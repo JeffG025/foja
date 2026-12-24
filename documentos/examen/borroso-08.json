@@ -1,0 +1,47 @@
+{
+  "idioma" : "es",
+  "efecto" : "borroso",
+  "trampa" : "",
+  "datos" : {
+    "tipo" : "factura",
+    "proveedor" : {
+      "nombre" : "Rotulación Mar Abierto",
+      "idFiscal" : "RMA150820XX8"
+    },
+    "receptor" : {
+      "nombre" : "Repostería Luna de Azúcar",
+      "idFiscal" : "RLA190315XX2"
+    },
+    "folio" : "141",
+    "uuid" : null,
+    "fecha" : "2026-07-28",
+    "fechaImpresa" : "28 de julio de 2026",
+    "moneda" : "MXN",
+    "tipoCambio" : null,
+    "subtotal" : "910",
+    "descuento" : null,
+    "otrosCargos" : null,
+    "total" : "1055.60",
+    "conceptos" : [ {
+      "descripcion" : "Lona impresa 2 x 1 m",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : "380",
+      "importe" : "380",
+      "descuento" : null
+    }, {
+      "descripcion" : "Vinil para vitrina",
+      "cantidad" : "2",
+      "unidad" : null,
+      "precio" : "265",
+      "importe" : "530",
+      "descuento" : null
+    } ],
+    "impuestos" : [ {
+      "nombre" : "IVA",
+      "tasa" : "16",
+      "importe" : "145.60",
+      "retenido" : false
+    } ]
+  }
+}

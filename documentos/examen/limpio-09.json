@@ -1,0 +1,42 @@
+{
+  "idioma" : "en",
+  "efecto" : "",
+  "trampa" : "",
+  "datos" : {
+    "tipo" : "factura",
+    "proveedor" : {
+      "nombre" : "Cedar & Vine Design Studio",
+      "idFiscal" : "00-5520184"
+    },
+    "receptor" : {
+      "nombre" : "Repostería Luna de Azúcar",
+      "idFiscal" : null
+    },
+    "folio" : "CV-1093",
+    "uuid" : null,
+    "fecha" : "2026-09-22",
+    "fechaImpresa" : "Sep 22, 2026",
+    "moneda" : "USD",
+    "tipoCambio" : null,
+    "subtotal" : "581.50",
+    "descuento" : null,
+    "otrosCargos" : null,
+    "total" : "581.50",
+    "conceptos" : [ {
+      "descripcion" : "Brand design, hours",
+      "cantidad" : "6.50",
+      "unidad" : null,
+      "precio" : "85",
+      "importe" : "552.50",
+      "descuento" : null
+    }, {
+      "descripcion" : "Stock photo license",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : "29",
+      "importe" : "29",
+      "descuento" : null
+    } ],
+    "impuestos" : [ ]
+  }
+}

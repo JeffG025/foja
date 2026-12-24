@@ -1,0 +1,10 @@
+{
+  "huella" : "339ad35e2825c0b539147035117c614c1fe6687d7c3bb414dc2545fb4dbbf3e1",
+  "modelo" : "gemini-3.5-flash-lite",
+  "instrucciones" : "v1",
+  "respuesta" : "{\n  \"type\": \"ticket\",\n  \"supplier\": \"Plásticos y Desechables Omega\",\n  \"supplier_tax_id\": \"PDO140321XX2\",\n  \"customer\": null,\n  \"customer_tax_id\": null,\n  \"number\": \"60277\",\n  \"uuid\": null,\n  \"date_printed\": \"07/12/2026\",\n  \"date\": \"2026-12-07\",\n  \"currency\": \"MXN\",\n  \"lines\": [\n    {\n      \"description\": \"VASO 8 OZ, 50 PZ\",\n      \"quantity\": 3,\n      \"unit_price\": 47.0,\n      \"amount\": 141.0\n    },\n    {\n      \"description\": \"CUCHARA, 100 PZ\",\n      \"quantity\": 2,\n      \"unit_price\": 39.9,\n      \"amount\": 79.8\n    },\n    {\n      \"description\": \"SERVILLETA, 500 PZ\",\n      \"quantity\": 1,\n      \"unit_price\": 68.0,\n      \"amount\": 68.0\n    }\n  ],\n  \"subtotal\": 248.97,\n  \"discount\": null,\n  \"other_charges\": null,\n  \"taxes\": [\n    {\n      \"name\": \"IVA\",\n      \"rate\": 16.0,\n      \"amount\": 39.83,\n      \"withheld\": false\n    }\n  ],\n  \"total\": 288.8\n}",
+  "error" : null,
+  "tokensEntrada" : 1584,
+  "tokensSalida" : 391,
+  "milisegundos" : 2431
+}

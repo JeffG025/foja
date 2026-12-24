@@ -1,0 +1,10 @@
+{
+  "huella" : "c1e38459663a0dd9839d45aabb2e7c48140f4c69803fa7d20dde490d799ab23d",
+  "modelo" : "gemini-3.5-flash-lite",
+  "instrucciones" : "v1",
+  "respuesta" : "{\n  \"type\": \"factura\",\n  \"supplier\": \"Frutas y Verduras San Isidro\",\n  \"supplier_tax_id\": \"FVI110515XX4\",\n  \"customer\": \"Repostería Luna de Azúcar\",\n  \"customer_tax_id\": \"RLA190315XX2\",\n  \"number\": \"SI-908\",\n  \"uuid\": null,\n  \"date_printed\": \"11/11/2026\",\n  \"date\": \"2026-11-11\",\n  \"currency\": \"MXN\",\n  \"lines\": [\n    {\n      \"description\": \"Fresa, caja 5 kg\",\n      \"quantity\": 8,\n      \"unit_price\": 245.0,\n      \"amount\": 1960.0\n    },\n    {\n      \"description\": \"Zarzamora, caja 2 kg\",\n      \"quantity\": 3,\n      \"unit_price\": 310.0,\n      \"amount\": 930.0\n    },\n    {\n      \"description\": \"Limón persa kg\",\n      \"quantity\": 10,\n      \"unit_price\": 28.9,\n      \"amount\": 289.0\n    }\n  ],\n  \"subtotal\": 3179.0,\n  \"discount\": null,\n  \"other_charges\": null,\n  \"taxes\": [\n    {\n      \"name\": \"IVA\",\n      \"rate\": 0.0,\n      \"amount\": 0.0,\n      \"withheld\": false\n    }\n  ],\n  \"total\": 3179.0\n}",
+  "error" : null,
+  "tokensEntrada" : 1620,
+  "tokensSalida" : 408,
+  "milisegundos" : 2409
+}

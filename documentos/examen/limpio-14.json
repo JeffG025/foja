@@ -1,0 +1,59 @@
+{
+  "idioma" : "en",
+  "efecto" : "",
+  "trampa" : "",
+  "datos" : {
+    "tipo" : "factura",
+    "proveedor" : {
+      "nombre" : "Maple Hollow Packaging",
+      "idFiscal" : "00-1290463"
+    },
+    "receptor" : {
+      "nombre" : "Repostería Luna de Azúcar",
+      "idFiscal" : null
+    },
+    "folio" : "MH-7780",
+    "uuid" : null,
+    "fecha" : "2026-07-09",
+    "fechaImpresa" : "07/09/2026",
+    "moneda" : "USD",
+    "tipoCambio" : null,
+    "subtotal" : "293.47",
+    "descuento" : null,
+    "otrosCargos" : null,
+    "total" : "316.21",
+    "conceptos" : [ {
+      "descripcion" : "Kraft cake box, 10 in",
+      "cantidad" : "250",
+      "unidad" : null,
+      "precio" : "0.94",
+      "importe" : "235",
+      "descuento" : null
+    }, {
+      "descripcion" : "Clear window bag",
+      "cantidad" : "100",
+      "unidad" : null,
+      "precio" : "0.18",
+      "importe" : "18",
+      "descuento" : null
+    }, {
+      "descripcion" : "Packing tape, 6-pack",
+      "cantidad" : "3",
+      "unidad" : null,
+      "precio" : "13.49",
+      "importe" : "40.47",
+      "descuento" : null
+    } ],
+    "impuestos" : [ {
+      "nombre" : "State tax",
+      "tasa" : "6.25",
+      "importe" : "18.34",
+      "retenido" : false
+    }, {
+      "nombre" : "County tax",
+      "tasa" : "1.50",
+      "importe" : "4.40",
+      "retenido" : false
+    } ]
+  }
+}

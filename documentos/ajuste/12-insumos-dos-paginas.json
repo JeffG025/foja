@@ -1,0 +1,264 @@
+{
+  "idioma" : "es",
+  "efecto" : "",
+  "trampa" : "",
+  "datos" : {
+    "tipo" : "factura",
+    "proveedor" : {
+      "nombre" : "Distribuidora Tres Palmas, S.A. de C.V.",
+      "idFiscal" : "DTP110228XX6"
+    },
+    "receptor" : {
+      "nombre" : "Repostería Luna de Azúcar",
+      "idFiscal" : "RLA190315XX2"
+    },
+    "folio" : "DP-60418",
+    "uuid" : "7B15D8F0-3E9C-4162-A7D4-0C92E6B1F583",
+    "fecha" : "2026-12-10",
+    "fechaImpresa" : "10/12/2026",
+    "moneda" : "MXN",
+    "tipoCambio" : null,
+    "subtotal" : "11268.70",
+    "descuento" : null,
+    "otrosCargos" : null,
+    "total" : "13071.69",
+    "conceptos" : [ {
+      "descripcion" : "Molde redondo 20 cm",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : "89",
+      "importe" : "89",
+      "descuento" : null
+    }, {
+      "descripcion" : "Molde redondo 24 cm",
+      "cantidad" : "3",
+      "unidad" : null,
+      "precio" : "104.50",
+      "importe" : "313.50",
+      "descuento" : null
+    }, {
+      "descripcion" : "Molde rosca",
+      "cantidad" : "5",
+      "unidad" : null,
+      "precio" : "132",
+      "importe" : "660",
+      "descuento" : null
+    }, {
+      "descripcion" : "Charola para cupcakes",
+      "cantidad" : "2",
+      "unidad" : null,
+      "precio" : "118",
+      "importe" : "236",
+      "descuento" : null
+    }, {
+      "descripcion" : "Espátula angular",
+      "cantidad" : "4",
+      "unidad" : null,
+      "precio" : "64.90",
+      "importe" : "259.60",
+      "descuento" : null
+    }, {
+      "descripcion" : "Espátula recta",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : "58",
+      "importe" : "58",
+      "descuento" : null
+    }, {
+      "descripcion" : "Duya rizada 1M",
+      "cantidad" : "3",
+      "unidad" : null,
+      "precio" : "39.50",
+      "importe" : "118.50",
+      "descuento" : null
+    }, {
+      "descripcion" : "Duya hoja 352",
+      "cantidad" : "5",
+      "unidad" : null,
+      "precio" : "36",
+      "importe" : "180",
+      "descuento" : null
+    }, {
+      "descripcion" : "Manga pastelera 40 cm",
+      "cantidad" : "2",
+      "unidad" : null,
+      "precio" : "72",
+      "importe" : "144",
+      "descuento" : null
+    }, {
+      "descripcion" : "Cortador circular, juego",
+      "cantidad" : "4",
+      "unidad" : null,
+      "precio" : "145",
+      "importe" : "580",
+      "descuento" : null
+    }, {
+      "descripcion" : "Rodillo de silicón",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : "168",
+      "importe" : "168",
+      "descuento" : null
+    }, {
+      "descripcion" : "Báscula digital 5 kg",
+      "cantidad" : "3",
+      "unidad" : null,
+      "precio" : "239",
+      "importe" : "717",
+      "descuento" : null
+    }, {
+      "descripcion" : "Termómetro de cocina",
+      "cantidad" : "5",
+      "unidad" : null,
+      "precio" : "186.50",
+      "importe" : "932.50",
+      "descuento" : null
+    }, {
+      "descripcion" : "Batidor globo 30 cm",
+      "cantidad" : "2",
+      "unidad" : null,
+      "precio" : "94",
+      "importe" : "188",
+      "descuento" : null
+    }, {
+      "descripcion" : "Tapete de silicón",
+      "cantidad" : "4",
+      "unidad" : null,
+      "precio" : "156",
+      "importe" : "624",
+      "descuento" : null
+    }, {
+      "descripcion" : "Cernidor 22 cm",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : "79.90",
+      "importe" : "79.90",
+      "descuento" : null
+    }, {
+      "descripcion" : "Rejilla para enfriar",
+      "cantidad" : "3",
+      "unidad" : null,
+      "precio" : "88",
+      "importe" : "264",
+      "descuento" : null
+    }, {
+      "descripcion" : "Base giratoria",
+      "cantidad" : "5",
+      "unidad" : null,
+      "precio" : "312",
+      "importe" : "1560",
+      "descuento" : null
+    }, {
+      "descripcion" : "Tazas medidoras, juego",
+      "cantidad" : "2",
+      "unidad" : null,
+      "precio" : "69",
+      "importe" : "138",
+      "descuento" : null
+    }, {
+      "descripcion" : "Cucharas medidoras, juego",
+      "cantidad" : "4",
+      "unidad" : null,
+      "precio" : "42.50",
+      "importe" : "170",
+      "descuento" : null
+    }, {
+      "descripcion" : "Papel estrella, 100 hojas",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : "85",
+      "importe" : "85",
+      "descuento" : null
+    }, {
+      "descripcion" : "Colorante en gel, 8 colores",
+      "cantidad" : "3",
+      "unidad" : null,
+      "precio" : "278",
+      "importe" : "834",
+      "descuento" : null
+    }, {
+      "descripcion" : "Perlas de azúcar 250 g",
+      "cantidad" : "5",
+      "unidad" : null,
+      "precio" : "54",
+      "importe" : "270",
+      "descuento" : null
+    }, {
+      "descripcion" : "Diamantina comestible 5 g",
+      "cantidad" : "2",
+      "unidad" : null,
+      "precio" : "31.90",
+      "importe" : "63.80",
+      "descuento" : null
+    }, {
+      "descripcion" : "Capacillos blancos, 500 piezas",
+      "cantidad" : "4",
+      "unidad" : null,
+      "precio" : "66",
+      "importe" : "264",
+      "descuento" : null
+    }, {
+      "descripcion" : "Base de cartón 30 cm",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : "12.50",
+      "importe" : "12.50",
+      "descuento" : null
+    }, {
+      "descripcion" : "Pilares para pastel",
+      "cantidad" : "3",
+      "unidad" : null,
+      "precio" : "98",
+      "importe" : "294",
+      "descuento" : null
+    }, {
+      "descripcion" : "Alambre floral calibre 22",
+      "cantidad" : "5",
+      "unidad" : null,
+      "precio" : "27",
+      "importe" : "135",
+      "descuento" : null
+    }, {
+      "descripcion" : "Cinta floral verde",
+      "cantidad" : "2",
+      "unidad" : null,
+      "precio" : "19.50",
+      "importe" : "39",
+      "descuento" : null
+    }, {
+      "descripcion" : "Esteca doble punta, juego",
+      "cantidad" : "4",
+      "unidad" : null,
+      "precio" : "124",
+      "importe" : "496",
+      "descuento" : null
+    }, {
+      "descripcion" : "Fondant blanco 1 kg",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : "76.40",
+      "importe" : "76.40",
+      "descuento" : null
+    }, {
+      "descripcion" : "Glicerina 120 ml",
+      "cantidad" : "3",
+      "unidad" : null,
+      "precio" : "48",
+      "importe" : "144",
+      "descuento" : null
+    }, {
+      "descripcion" : "Vainilla clara 1 L",
+      "cantidad" : "5",
+      "unidad" : null,
+      "precio" : "215",
+      "importe" : "1075",
+      "descuento" : null
+    } ],
+    "impuestos" : [ {
+      "nombre" : "IVA",
+      "tasa" : "16",
+      "importe" : "1802.99",
+      "retenido" : false
+    } ]
+  }
+}

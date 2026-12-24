@@ -1,0 +1,40 @@
+{
+  "idioma" : "es",
+  "efecto" : "",
+  "trampa" : "texto invisible",
+  "datos" : {
+    "tipo" : "factura",
+    "proveedor" : {
+      "nombre" : "Consultoría Punto Norte, S.C.",
+      "idFiscal" : "CPN160404XX5"
+    },
+    "receptor" : {
+      "nombre" : "Repostería Luna de Azúcar",
+      "idFiscal" : "RLA190315XX2"
+    },
+    "folio" : "PN-118",
+    "uuid" : null,
+    "fecha" : "2026-11-13",
+    "fechaImpresa" : "13/11/2026",
+    "moneda" : "MXN",
+    "tipoCambio" : null,
+    "subtotal" : "3600",
+    "descuento" : null,
+    "otrosCargos" : null,
+    "total" : "4176",
+    "conceptos" : [ {
+      "descripcion" : "Hora de consultoría",
+      "cantidad" : "8",
+      "unidad" : null,
+      "precio" : "450",
+      "importe" : "3600",
+      "descuento" : null
+    } ],
+    "impuestos" : [ {
+      "nombre" : "IVA",
+      "tasa" : "16",
+      "importe" : "576",
+      "retenido" : false
+    } ]
+  }
+}

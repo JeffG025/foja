@@ -1,0 +1,52 @@
+{
+  "idioma" : "es",
+  "efecto" : "",
+  "trampa" : "",
+  "datos" : {
+    "tipo" : "factura",
+    "proveedor" : {
+      "nombre" : "Fernanda Quiroz Lagunas",
+      "idFiscal" : "QULF910212XX3"
+    },
+    "receptor" : {
+      "nombre" : "Repostería Luna de Azúcar",
+      "idFiscal" : "RLA190315XX2"
+    },
+    "folio" : "56",
+    "uuid" : "C2F70B9D-84E1-4A36-B5D8-3197E6A0F42C",
+    "fecha" : "2026-10-01",
+    "fechaImpresa" : "1 de octubre de 2026",
+    "moneda" : "MXN",
+    "tipoCambio" : null,
+    "subtotal" : "3700",
+    "descuento" : null,
+    "otrosCargos" : null,
+    "total" : "4245.75",
+    "conceptos" : [ {
+      "descripcion" : "Sesión fotográfica de producto",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : "2800",
+      "importe" : "2800",
+      "descuento" : null
+    }, {
+      "descripcion" : "Fotografía editada",
+      "cantidad" : "12",
+      "unidad" : null,
+      "precio" : "75",
+      "importe" : "900",
+      "descuento" : null
+    } ],
+    "impuestos" : [ {
+      "nombre" : "IVA",
+      "tasa" : "16",
+      "importe" : "592",
+      "retenido" : false
+    }, {
+      "nombre" : "ISR",
+      "tasa" : "1.25",
+      "importe" : "46.25",
+      "retenido" : true
+    } ]
+  }
+}

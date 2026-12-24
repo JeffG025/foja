@@ -1,0 +1,47 @@
+{
+  "idioma" : "es",
+  "efecto" : "",
+  "trampa" : "",
+  "datos" : {
+    "tipo" : "factura",
+    "proveedor" : {
+      "nombre" : "Seguros Cumbre Alta, S.A.",
+      "idFiscal" : "SCA990610XX2"
+    },
+    "receptor" : {
+      "nombre" : "Repostería Luna de Azúcar",
+      "idFiscal" : "RLA190315XX2"
+    },
+    "folio" : "P-7719004",
+    "uuid" : "F8D16C02-AB93-45E7-8D70-24B9E3F5A61C",
+    "fecha" : "2026-09-01",
+    "fechaImpresa" : "01-09-2026",
+    "moneda" : "MXN",
+    "tipoCambio" : null,
+    "subtotal" : "8970.36",
+    "descuento" : null,
+    "otrosCargos" : null,
+    "total" : "10405.62",
+    "conceptos" : [ {
+      "descripcion" : "Prima anual, local comercial",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : "8420.36",
+      "importe" : "8420.36",
+      "descuento" : null
+    }, {
+      "descripcion" : "Derecho de póliza",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : "550",
+      "importe" : "550",
+      "descuento" : null
+    } ],
+    "impuestos" : [ {
+      "nombre" : "IVA",
+      "tasa" : "16",
+      "importe" : "1435.26",
+      "retenido" : false
+    } ]
+  }
+}

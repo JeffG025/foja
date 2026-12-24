@@ -1,0 +1,54 @@
+{
+  "idioma" : "es",
+  "efecto" : "girado",
+  "trampa" : "",
+  "datos" : {
+    "tipo" : "ticket",
+    "proveedor" : {
+      "nombre" : "Mercería El Hilván",
+      "idFiscal" : "MHI100205XX7"
+    },
+    "receptor" : {
+      "nombre" : null,
+      "idFiscal" : null
+    },
+    "folio" : "30987",
+    "uuid" : null,
+    "fecha" : "2026-10-09",
+    "fechaImpresa" : "09/10/2026",
+    "moneda" : "MXN",
+    "tipoCambio" : null,
+    "subtotal" : "160.78",
+    "descuento" : null,
+    "otrosCargos" : null,
+    "total" : "186.50",
+    "conceptos" : [ {
+      "descripcion" : "Listón 1 cm, metro",
+      "cantidad" : "5",
+      "unidad" : null,
+      "precio" : "8.50",
+      "importe" : "42.50",
+      "descuento" : null
+    }, {
+      "descripcion" : "Encaje blanco, metro",
+      "cantidad" : "2",
+      "unidad" : null,
+      "precio" : "24",
+      "importe" : "48",
+      "descuento" : null
+    }, {
+      "descripcion" : "Tijera",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : "96",
+      "importe" : "96",
+      "descuento" : null
+    } ],
+    "impuestos" : [ {
+      "nombre" : "IVA",
+      "tasa" : "16",
+      "importe" : "25.72",
+      "retenido" : false
+    } ]
+  }
+}

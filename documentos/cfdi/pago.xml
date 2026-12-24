@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Ejemplo sin validez fiscal: empresas, RFC y sellos inventados -->
+<cfdi:Comprobante xmlns:cfdi="http://www.sat.gob.mx/cfd/4" xmlns:tfd="http://www.sat.gob.mx/TimbreFiscalDigital" Version="4.0" Serie="P" Folio="77" Fecha="2026-11-15T11:24:05" Sello="EJEMPLO" NoCertificado="00000000000000000000" Certificado="EJEMPLO" SubTotal="0" Moneda="XXX" Total="0" TipoDeComprobante="P" Exportacion="01" LugarExpedicion="40900">
+  <cfdi:Emisor Rfc="EPA180611XX4" Nombre="Empaques del Pacífico, S. de R.L." RegimenFiscal="601"/>
+  <cfdi:Receptor Rfc="RLA190315XX2" Nombre="Repostería Luna de Azúcar" DomicilioFiscalReceptor="40900" RegimenFiscalReceptor="626" UsoCFDI="CP01"/>
+  <cfdi:Conceptos>
+    <cfdi:Concepto ClaveProdServ="01010101" Cantidad="1" ClaveUnidad="ACT" Descripcion="Pago" ValorUnitario="0" Importe="0" ObjetoImp="01"/>
+  </cfdi:Conceptos>
+  <cfdi:Complemento>
+    <tfd:TimbreFiscalDigital Version="1.1" UUID="0F4A8D61-B952-4C37-86E0-7D13C5B2FA98" FechaTimbrado="2026-11-15T11:24:39" RfcProvCertif="EJE010101XX0" SelloCFD="EJEMPLO" NoCertificadoSAT="00000000000000000000" SelloSAT="EJEMPLO"/>
+  </cfdi:Complemento>
+</cfdi:Comprobante>

@@ -1,0 +1,47 @@
+{
+  "idioma" : "es",
+  "efecto" : "",
+  "trampa" : "",
+  "datos" : {
+    "tipo" : "factura",
+    "proveedor" : {
+      "nombre" : "Lácteos Cerro Verde, S.A. de C.V.",
+      "idFiscal" : "LCV140506XX1"
+    },
+    "receptor" : {
+      "nombre" : "Repostería Luna de Azúcar",
+      "idFiscal" : "RLA190315XX2"
+    },
+    "folio" : "LC-3301",
+    "uuid" : "10A4C6E8-51B7-4D39-8F02-6BC3D7E9A145",
+    "fecha" : "2026-08-04",
+    "fechaImpresa" : "04/08/2026",
+    "moneda" : "MXN",
+    "tipoCambio" : null,
+    "subtotal" : "3586",
+    "descuento" : null,
+    "otrosCargos" : null,
+    "total" : "3586",
+    "conceptos" : [ {
+      "descripcion" : "Mantequilla sin sal 1 kg",
+      "cantidad" : "12",
+      "unidad" : null,
+      "precio" : "189",
+      "importe" : "2268",
+      "descuento" : null
+    }, {
+      "descripcion" : "Queso crema 1.36 kg",
+      "cantidad" : "8",
+      "unidad" : null,
+      "precio" : "164.75",
+      "importe" : "1318",
+      "descuento" : null
+    } ],
+    "impuestos" : [ {
+      "nombre" : "IVA",
+      "tasa" : "0",
+      "importe" : "0",
+      "retenido" : false
+    } ]
+  }
+}

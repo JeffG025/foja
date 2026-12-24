@@ -1,0 +1,54 @@
+{
+  "idioma" : "es",
+  "efecto" : "",
+  "trampa" : "",
+  "datos" : {
+    "tipo" : "factura",
+    "proveedor" : {
+      "nombre" : "Harinas Espiga Azul, S.A. de C.V.",
+      "idFiscal" : "HEA150203XX1"
+    },
+    "receptor" : {
+      "nombre" : "Repostería Luna de Azúcar",
+      "idFiscal" : "RLA190315XX2"
+    },
+    "folio" : "A-1482",
+    "uuid" : "3F2B6A10-7C41-4E8B-9D25-1A6E0C48B7F1",
+    "fecha" : "2026-11-12",
+    "fechaImpresa" : "12/11/2026",
+    "moneda" : "MXN",
+    "tipoCambio" : null,
+    "subtotal" : "3375.90",
+    "descuento" : null,
+    "otrosCargos" : null,
+    "total" : "3375.90",
+    "conceptos" : [ {
+      "descripcion" : "Harina de trigo repostera, bulto 25 kg",
+      "cantidad" : "6",
+      "unidad" : null,
+      "precio" : "412.50",
+      "importe" : "2475",
+      "descuento" : null
+    }, {
+      "descripcion" : "Azúcar glass, caja 10 kg",
+      "cantidad" : "2",
+      "unidad" : null,
+      "precio" : "318",
+      "importe" : "636",
+      "descuento" : null
+    }, {
+      "descripcion" : "Levadura seca, caja 20 sobres",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : "264.90",
+      "importe" : "264.90",
+      "descuento" : null
+    } ],
+    "impuestos" : [ {
+      "nombre" : "IVA",
+      "tasa" : "0",
+      "importe" : "0",
+      "retenido" : false
+    } ]
+  }
+}

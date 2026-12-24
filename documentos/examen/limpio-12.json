@@ -1,0 +1,47 @@
+{
+  "idioma" : "en",
+  "efecto" : "",
+  "trampa" : "",
+  "datos" : {
+    "tipo" : "ticket",
+    "proveedor" : {
+      "nombre" : "Morning Lark Coffee",
+      "idFiscal" : null
+    },
+    "receptor" : {
+      "nombre" : null,
+      "idFiscal" : null
+    },
+    "folio" : "0815",
+    "uuid" : null,
+    "fecha" : "2026-11-14",
+    "fechaImpresa" : "11/14/2026",
+    "moneda" : "USD",
+    "tipoCambio" : null,
+    "subtotal" : "13.45",
+    "descuento" : null,
+    "otrosCargos" : "2.50",
+    "total" : "17.14",
+    "conceptos" : [ {
+      "descripcion" : "Cappuccino",
+      "cantidad" : "2",
+      "unidad" : null,
+      "precio" : null,
+      "importe" : "9.50",
+      "descuento" : null
+    }, {
+      "descripcion" : "Blueberry scone",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : null,
+      "importe" : "3.95",
+      "descuento" : null
+    } ],
+    "impuestos" : [ {
+      "nombre" : "Sales tax",
+      "tasa" : "8.875",
+      "importe" : "1.19",
+      "retenido" : false
+    } ]
+  }
+}

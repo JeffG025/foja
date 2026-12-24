@@ -1,0 +1,10 @@
+{
+  "huella" : "8b701368b058e007a74baf5645b076b5a5edf641494c65c0ccd947edd1f3f19f",
+  "modelo" : "gemini-3.5-flash-lite",
+  "instrucciones" : "v1",
+  "respuesta" : "{\n  \"type\": \"ticket\",\n  \"supplier\": \"Sunrise Bagels\",\n  \"supplier_tax_id\": null,\n  \"customer\": null,\n  \"customer_tax_id\": null,\n  \"number\": \"118\",\n  \"uuid\": null,\n  \"date_printed\": \"08/10/2026\",\n  \"date\": \"2026-08-10\",\n  \"currency\": \"USD\",\n  \"lines\": [\n    {\n      \"description\": \"Everything bagel\",\n      \"quantity\": 3,\n      \"unit_price\": null,\n      \"amount\": 7.80\n    },\n    {\n      \"description\": \"Cold brew\",\n      \"quantity\": 2,\n      \"unit_price\": null,\n      \"amount\": 8.80\n    }\n  ],\n  \"subtotal\": 16.60,\n  \"discount\": null,\n  \"other_charges\": 3.00,\n  \"taxes\": [\n    {\n      \"name\": \"Sales tax\",\n      \"rate\": 8.0,\n      \"amount\": 1.33,\n      \"withheld\": false\n    }\n  ],\n  \"total\": 20.93\n}",
+  "error" : null,
+  "tokensEntrada" : 1620,
+  "tokensSalida" : 300,
+  "milisegundos" : 1779
+}

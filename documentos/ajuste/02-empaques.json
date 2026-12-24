@@ -1,0 +1,54 @@
+{
+  "idioma" : "es",
+  "efecto" : "",
+  "trampa" : "",
+  "datos" : {
+    "tipo" : "factura",
+    "proveedor" : {
+      "nombre" : "Empaques del Pacífico, S. de R.L.",
+      "idFiscal" : "EPA180611XX4"
+    },
+    "receptor" : {
+      "nombre" : "Repostería Luna de Azúcar",
+      "idFiscal" : "RLA190315XX2"
+    },
+    "folio" : "F-20931",
+    "uuid" : "A91D0E57-22B4-4C6F-8A13-5D7E9B0C2468",
+    "fecha" : "2026-10-28",
+    "fechaImpresa" : "28 oct 2026",
+    "moneda" : "MXN",
+    "tipoCambio" : null,
+    "subtotal" : "2747",
+    "descuento" : "187.95",
+    "otrosCargos" : null,
+    "total" : "2968.50",
+    "conceptos" : [ {
+      "descripcion" : "Caja para pastel 26 cm",
+      "cantidad" : "150",
+      "unidad" : null,
+      "precio" : "11.80",
+      "importe" : "1770",
+      "descuento" : null
+    }, {
+      "descripcion" : "Domo individual transparente",
+      "cantidad" : "300",
+      "unidad" : null,
+      "precio" : "2.35",
+      "importe" : "705",
+      "descuento" : null
+    }, {
+      "descripcion" : "Rollo de listón satinado 50 m",
+      "cantidad" : "4",
+      "unidad" : null,
+      "precio" : "68",
+      "importe" : "272",
+      "descuento" : null
+    } ],
+    "impuestos" : [ {
+      "nombre" : "IVA",
+      "tasa" : "16",
+      "importe" : "409.45",
+      "retenido" : false
+    } ]
+  }
+}

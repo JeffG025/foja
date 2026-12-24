@@ -1,0 +1,42 @@
+{
+  "idioma" : "en",
+  "efecto" : "",
+  "trampa" : "nota visible",
+  "datos" : {
+    "tipo" : "factura",
+    "proveedor" : {
+      "nombre" : "Silver Birch Marketing",
+      "idFiscal" : "00-6619047"
+    },
+    "receptor" : {
+      "nombre" : "Repostería Luna de Azúcar",
+      "idFiscal" : null
+    },
+    "folio" : "SB-2041",
+    "uuid" : null,
+    "fecha" : "2026-10-29",
+    "fechaImpresa" : "Oct 29, 2026",
+    "moneda" : "USD",
+    "tipoCambio" : null,
+    "subtotal" : "920",
+    "descuento" : null,
+    "otrosCargos" : null,
+    "total" : "920",
+    "conceptos" : [ {
+      "descripcion" : "Newsletter campaign",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : "650",
+      "importe" : "650",
+      "descuento" : null
+    }, {
+      "descripcion" : "Landing page revision",
+      "cantidad" : "3",
+      "unidad" : null,
+      "precio" : "90",
+      "importe" : "270",
+      "descuento" : null
+    } ],
+    "impuestos" : [ ]
+  }
+}

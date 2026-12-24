@@ -1,0 +1,47 @@
+{
+  "idioma" : "es",
+  "efecto" : "",
+  "trampa" : "",
+  "datos" : {
+    "tipo" : "factura",
+    "proveedor" : {
+      "nombre" : "Plomería Integral Ríos",
+      "idFiscal" : "PIR170101XX9"
+    },
+    "receptor" : {
+      "nombre" : "Repostería Luna de Azúcar",
+      "idFiscal" : "RLA190315XX2"
+    },
+    "folio" : "0932",
+    "uuid" : null,
+    "fecha" : "2026-11-05",
+    "fechaImpresa" : "05/11/2026",
+    "moneda" : "MXN",
+    "tipoCambio" : null,
+    "subtotal" : "1927.50",
+    "descuento" : null,
+    "otrosCargos" : null,
+    "total" : "2235.90",
+    "conceptos" : [ {
+      "descripcion" : "Cambio de tarja y mezcladora",
+      "cantidad" : "1",
+      "unidad" : null,
+      "precio" : "1650",
+      "importe" : "1650",
+      "descuento" : null
+    }, {
+      "descripcion" : "Metro de tubería PPR",
+      "cantidad" : "3",
+      "unidad" : null,
+      "precio" : "92.50",
+      "importe" : "277.50",
+      "descuento" : null
+    } ],
+    "impuestos" : [ {
+      "nombre" : "IVA",
+      "tasa" : "16",
+      "importe" : "308.40",
+      "retenido" : false
+    } ]
+  }
+}
